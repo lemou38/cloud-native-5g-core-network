@@ -1,0 +1,60 @@
+-----------------------------------------------------------
+Server listening on 5201
+-----------------------------------------------------------
+Accepted connection from 172.30.0.2, port 34603
+[  5] local 172.30.0.100 port 5201 connected to 172.30.0.2 port 35709
+[ ID] Interval           Transfer     Bitrate
+[  5]   0.00-1.00   sec  66.6 MBytes   557 Mbits/sec                  
+[  5]   1.00-2.00   sec  73.0 MBytes   612 Mbits/sec                  
+[  5]   2.00-3.00   sec  73.1 MBytes   614 Mbits/sec                  
+[  5]   3.00-4.00   sec  76.1 MBytes   639 Mbits/sec                  
+[  5]   4.00-5.00   sec  76.1 MBytes   638 Mbits/sec                  
+[  5]   5.00-6.00   sec  76.6 MBytes   642 Mbits/sec                  
+[  5]   6.00-7.00   sec  75.6 MBytes   635 Mbits/sec                  
+[  5]   7.00-8.00   sec  74.2 MBytes   623 Mbits/sec                  
+[  5]   8.00-9.00   sec  75.1 MBytes   630 Mbits/sec                  
+[  5]   9.00-10.00  sec  76.8 MBytes   645 Mbits/sec                  
+[  5]  10.00-11.00  sec  75.2 MBytes   630 Mbits/sec                  
+[  5]  11.00-12.00  sec  75.6 MBytes   636 Mbits/sec                  
+[  5]  12.00-13.01  sec  76.6 MBytes   639 Mbits/sec                  
+[  5]  13.01-14.00  sec  75.6 MBytes   638 Mbits/sec                  
+[  5]  14.00-15.00  sec  73.9 MBytes   619 Mbits/sec                  
+[  5]  15.00-16.00  sec  75.6 MBytes   635 Mbits/sec                  
+[  5]  16.00-17.00  sec  76.9 MBytes   646 Mbits/sec                  
+[  5]  17.00-18.00  sec  75.9 MBytes   635 Mbits/sec                  
+[  5]  18.00-19.00  sec  75.8 MBytes   636 Mbits/sec                  
+[  5]  19.00-20.00  sec  76.6 MBytes   643 Mbits/sec                  
+[  5]  20.00-20.05  sec  3.25 MBytes   617 Mbits/sec                  
+- - - - - - - - - - - - - - - - - - - - - - - - -
+[ ID] Interval           Transfer     Bitrate
+[  5]   0.00-20.05  sec  1.47 GBytes   630 Mbits/sec                  receiver
+-----------------------------------------------------------
+Server listening on 5201
+-----------------------------------------------------------
+Accepted connection from 172.30.0.2, port 56329
+[  5] local 172.30.0.100 port 5201 connected to 172.30.0.2 port 50091
+[ ID] Interval           Transfer     Bitrate         Retr  Cwnd
+[  5]   0.00-1.00   sec  84.8 MBytes   712 Mbits/sec  113    679 KBytes       
+[  5]   1.00-2.00   sec  85.2 MBytes   715 Mbits/sec    9    569 KBytes       
+[  5]   2.00-3.00   sec  84.4 MBytes   708 Mbits/sec    0    669 KBytes       
+[  5]   3.00-4.00   sec  83.1 MBytes   697 Mbits/sec    1    561 KBytes       
+[  5]   4.00-5.00   sec  83.6 MBytes   701 Mbits/sec    0    658 KBytes       
+[  5]   5.00-6.00   sec  87.2 MBytes   732 Mbits/sec    1    548 KBytes       
+[  5]   6.00-7.00   sec  89.3 MBytes   749 Mbits/sec    0    656 KBytes       
+[  5]   7.00-8.00   sec  90.0 MBytes   755 Mbits/sec    6    557 KBytes       
+[  5]   8.00-9.00   sec  88.9 MBytes   745 Mbits/sec    0    662 KBytes       
+[  5]   9.00-10.00  sec  87.6 MBytes   734 Mbits/sec    5    559 KBytes       
+[  5]  10.00-11.00  sec  89.1 MBytes   748 Mbits/sec    0    666 KBytes       
+[  5]  11.00-12.00  sec  87.1 MBytes   730 Mbits/sec   19    579 KBytes       
+[  5]  12.00-13.00  sec  87.8 MBytes   737 Mbits/sec    1    471 KBytes       
+[  5]  13.00-14.00  sec  83.6 MBytes   701 Mbits/sec    0    587 KBytes       
+[  5]  14.00-15.00  sec  87.6 MBytes   735 Mbits/sec    0    686 KBytes       
+[  5]  15.00-16.00  sec  86.1 MBytes   723 Mbits/sec    6    586 KBytes       
+[  5]  16.00-17.00  sec  89.4 MBytes   750 Mbits/sec    0    688 KBytes       
+[  5]  17.00-18.00  sec  87.9 MBytes   737 Mbits/sec   13    590 KBytes       
+[  5]  18.00-19.00  sec  89.8 MBytes   753 Mbits/sec    2    498 KBytes       
+[  5]  19.00-20.00  sec  87.4 MBytes   733 Mbits/sec    0    609 KBytes       
+[  5]  20.00-20.04  sec  3.09 MBytes   579 Mbits/sec    0    615 KBytes       
+- - - - - - - - - - - - - - - - - - - - - - - - -
+[ ID] Interval           Transfer     Bitrate         Retr
+[  5]   0.00-20.04  sec  1.70 GBytes   729 Mbits/sec  176             sender

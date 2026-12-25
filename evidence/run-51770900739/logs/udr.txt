@@ -1,0 +1,13 @@
+Open5GS daemon v2.8.0-48-gf87da61
+
+12/25 10:32:33.148: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/udr.yaml' (../lib/app/ogs-init.c:144)
+12/25 10:32:33.148: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/udr.log' (../lib/app/ogs-init.c:147)
+12/25 10:32:33.150: [sbi] INFO: Setup NF EndPoint(addr) [172.22.0.12:7777] (../lib/sbi/context.c:451)
+12/25 10:32:33.150: [sbi] INFO: Setup NF EndPoint(addr) [172.22.0.35:7777] (../lib/sbi/context.c:499)
+12/25 10:32:33.150: [dbi] INFO: MongoDB URI: 'mongodb://172.22.0.2/open5gs' (../lib/dbi/ogs-mongoc.c:128)
+12/25 10:32:33.151: [sbi] INFO: NF Service [nudr-dr] (../lib/sbi/context.c:2012)
+12/25 10:32:33.151: [sbi] INFO: nghttp2_server() [http://172.22.0.14]:7777 (../lib/sbi/nghttp2-server.c:454)
+12/25 10:32:33.151: [app] INFO: UDR initialize...done (../src/udr/app.c:31)
+12/25 10:32:33.153: [sbi] INFO: [7e7d5e04-004e-41f2-9b6e-136ca71eaf9d] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:322)
+12/25 10:32:33.154: [sbi] INFO: Setup NF EndPoint(addr) [172.22.0.12:7777] (../lib/sbi/nnrf-handler.c:1113)
+12/25 10:32:33.154: [sbi] INFO: [7e7e0228-004e-41f2-b215-f9000ed6760a] Subscription created until 2026-12-26T10:32:33.154327+00:00 [duration:86400000000,validity:86400.000000,patch:43200.000000] (../lib/sbi/nnrf-handler.c:1032)

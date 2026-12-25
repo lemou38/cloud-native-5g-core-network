@@ -1,0 +1,16 @@
+NAMES     IMAGE             STATUS
+nr_ue     docker_ueransim   Up 3 minutes
+nr_gnb    docker_ueransim   Up 4 minutes
+dn        docker_open5gs    Up 4 minutes
+upf       docker_open5gs    Up 18 seconds
+smf       docker_open5gs    Up 4 minutes
+amf       docker_open5gs    Up 4 minutes
+udr       docker_open5gs    Up 4 minutes
+bsf       docker_open5gs    Up 4 minutes
+ausf      docker_open5gs    Up 4 minutes
+pcf       docker_open5gs    Up 4 minutes
+nssf      docker_open5gs    Up 4 minutes
+udm       docker_open5gs    Up 4 minutes
+scp       docker_open5gs    Up 4 minutes
+nrf       docker_open5gs    Up 4 minutes
+mongo     mongo:6.0         Up 4 minutes

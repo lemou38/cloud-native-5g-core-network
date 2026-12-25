@@ -1,0 +1,13 @@
+{
+  "measurement_status": "measured",
+  "ping": {
+    "received": 50,
+    "rtt_min_ms": 0.32,
+    "rtt_mean_ms": 0.43888,
+    "rtt_median_ms": 0.3865,
+    "rtt_max_ms": 1.75,
+    "rtt_p95_ms": 0.682,
+    "sent": 50,
+    "packet_loss_percent": 0.0
+  }
+}
