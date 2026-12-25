@@ -1,0 +1,12 @@
+0:	from all lookup local
+32765:	from 192.168.100.6 lookup rt_uesimtun0
+32766:	from all lookup main
+32767:	from all lookup default
+
+default dev uesimtun0 table rt_uesimtun0 scope link 
+default via 172.22.0.1 dev eth0 
+172.22.0.0/24 dev eth0 proto kernel scope link src 172.22.0.24 
+broadcast 127.255.255.255 dev lo table local proto kernel scope link src 127.0.0.1 
+broadcast 172.22.0.255 dev eth0 table local proto kernel scope link src 172.22.0.24 
+fe80::/64 dev uesimtun0 proto kernel metric 256 pref medium
+multicast ff00::/8 dev uesimtun0 table local proto kernel metric 256 pref medium

@@ -1,0 +1,137 @@
+    1   0.000000   172.22.0.7 → 172.22.0.8   PFCP 72 PFCP Association Setup Request
+    2   0.000392   172.22.0.8 → 172.22.0.7   PFCP 80 PFCP Association Setup Response
+    7   0.344578  172.22.0.23 → 172.22.0.10  NGAP 130 NGSetupRequest
+    9   0.349077  172.22.0.10 → 172.22.0.23  NGAP 118 NGSetupResponse
+   11   1.506928  172.22.0.23 → 172.22.0.10  NGAP/NAS-5GS 138 InitialUEMessage, Registration request
+   12   1.509686  172.22.0.10 → 172.22.0.23  NGAP/NAS-5GS 106 SACK (Ack=1, Arwnd=106496) , DownlinkNASTransport, Registration reject (Payload was not forwarded)
+   13   1.509706  172.22.0.10 → 172.22.0.23  NGAP 82 UEContextReleaseCommand
+   15   1.509832  172.22.0.23 → 172.22.0.10  NGAP 106 UEContextReleaseComplete
+   19   8.525634   172.22.0.7 → 172.22.0.8   PFCP 58 PFCP Heartbeat Request
+   20   8.525877   172.22.0.8 → 172.22.0.7   PFCP 58 PFCP Heartbeat Response
+   21   8.525918   172.22.0.8 → 172.22.0.7   PFCP 58 PFCP Heartbeat Request
+   22   8.525998   172.22.0.7 → 172.22.0.8   PFCP 58 PFCP Heartbeat Response
+   23  11.515752  172.22.0.23 → 172.22.0.10  NGAP/NAS-5GS 138 InitialUEMessage, Registration request
+   24  11.519044  172.22.0.10 → 172.22.0.23  NGAP/NAS-5GS 146 SACK (Ack=3, Arwnd=106496) , DownlinkNASTransport, Authentication request
+   25  11.519390  172.22.0.23 → 172.22.0.10  NGAP/NAS-5GS 146 SACK (Ack=3, Arwnd=106496) , UplinkNASTransport, Authentication failure (Synch failure)
+   26  11.523031  172.22.0.10 → 172.22.0.23  NGAP/NAS-5GS 146 SACK (Ack=4, Arwnd=106496) , DownlinkNASTransport, Authentication request
+   27  11.523396  172.22.0.23 → 172.22.0.10  NGAP/NAS-5GS 146 SACK (Ack=4, Arwnd=106496) , UplinkNASTransport, Authentication response
+   28  11.525422  172.22.0.10 → 172.22.0.23  NGAP/NAS-5GS 126 SACK (Ack=5, Arwnd=106496) , DownlinkNASTransport, Security mode command
+   29  11.525803  172.22.0.23 → 172.22.0.10  NGAP/NAS-5GS 186 SACK (Ack=5, Arwnd=106496) , UplinkNASTransport
+   30  11.530921  172.22.0.10 → 172.22.0.23  NGAP/NAS-5GS 230 SACK (Ack=6, Arwnd=106496) , InitialContextSetupRequest
+   31  11.531071  172.22.0.23 → 172.22.0.10  NGAP 98 SACK (Ack=6, Arwnd=106496) , InitialContextSetupResponse
+   33  11.736033  172.22.0.23 → 172.22.0.10  NGAP/NAS-5GS 238 UplinkNASTransport, UplinkNASTransport
+   34  11.736395  172.22.0.10 → 172.22.0.23  NGAP/NAS-5GS 142 SACK (Ack=9, Arwnd=106496) , DownlinkNASTransport
+   35  11.741844   172.22.0.7 → 172.22.0.8   PFCP 638 PFCP Session Establishment Request
+   36  11.742145   172.22.0.8 → 172.22.0.7   PFCP 158 PFCP Session Establishment Response
+   37  11.742960  172.22.0.10 → 172.22.0.23  NGAP/NAS-5GS 242 PDUSessionResourceSetupRequest
+   39  11.743995  172.22.0.23 → 172.22.0.10  NGAP 102 PDUSessionResourceSetupResponse
+   40  11.744413   172.22.0.7 → 172.22.0.8   PFCP 117 PFCP Session Modification Request
+   41  11.744537   172.22.0.8 → 172.22.0.7   PFCP 63 PFCP Session Modification Response
+   45  19.527470   172.22.0.8 → 172.22.0.7   PFCP 58 PFCP Heartbeat Request
+   46  19.527760   172.22.0.7 → 172.22.0.8   PFCP 58 PFCP Heartbeat Response
+   47  19.527804   172.22.0.7 → 172.22.0.8   PFCP 58 PFCP Heartbeat Request
+   48  19.527855   172.22.0.8 → 172.22.0.7   PFCP 58 PFCP Heartbeat Response
+   49  20.890678  172.22.0.23 → 172.22.0.10  NGAP/NAS-5GS 138 InitialUEMessage, Registration request
+   50  20.891788   172.22.0.7 → 172.22.0.8   PFCP 58 PFCP Session Deletion Request
+   51  20.891892   172.22.0.8 → 172.22.0.7   PFCP 175 PFCP Session Deletion Response
+   52  20.896435  172.22.0.10 → 172.22.0.23  NGAP/NAS-5GS 146 SACK (Ack=11, Arwnd=106496) , DownlinkNASTransport, Authentication request
+   53  20.896813  172.22.0.23 → 172.22.0.10  NGAP/NAS-5GS 146 SACK (Ack=9, Arwnd=106496) , UplinkNASTransport, Authentication response
+   54  20.898873  172.22.0.10 → 172.22.0.23  NGAP/NAS-5GS 126 SACK (Ack=12, Arwnd=106496) , DownlinkNASTransport, Security mode command
+   55  20.899278  172.22.0.23 → 172.22.0.10  NGAP/NAS-5GS 186 SACK (Ack=10, Arwnd=106496) , UplinkNASTransport
+   56  20.899466  172.22.0.10 → 172.22.0.23  NGAP 98 SACK (Ack=13, Arwnd=106496) , UEContextReleaseCommand
+   57  20.899546  172.22.0.23 → 172.22.0.10  NGAP 122 SACK (Ack=11, Arwnd=106496) , UEContextReleaseComplete
+   58  20.903495  172.22.0.10 → 172.22.0.23  NGAP/NAS-5GS 230 SACK (Ack=14, Arwnd=106496) , InitialContextSetupRequest
+   59  20.903579  172.22.0.23 → 172.22.0.10  NGAP 98 SACK (Ack=12, Arwnd=106496) , InitialContextSetupResponse
+   61  21.104029  172.22.0.23 → 172.22.0.10  NGAP/NAS-5GS 238 UplinkNASTransport, UplinkNASTransport
+   62  21.104215  172.22.0.10 → 172.22.0.23  NGAP/NAS-5GS 142 SACK (Ack=17, Arwnd=106496) , DownlinkNASTransport
+   63  21.108705   172.22.0.7 → 172.22.0.8   PFCP 638 PFCP Session Establishment Request
+   64  21.108930   172.22.0.8 → 172.22.0.7   PFCP 158 PFCP Session Establishment Response
+   65  21.109519  172.22.0.10 → 172.22.0.23  NGAP/NAS-5GS 242 PDUSessionResourceSetupRequest
+   67  21.110499  172.22.0.23 → 172.22.0.10  NGAP 102 PDUSessionResourceSetupResponse
+   68  21.110911   172.22.0.7 → 172.22.0.8   PFCP 117 PFCP Session Modification Request
+   69  21.111011   172.22.0.8 → 172.22.0.7   PFCP 63 PFCP Session Modification Response
+   73  30.149072  172.22.0.23 → 172.22.0.10  NGAP/NAS-5GS 138 InitialUEMessage, Registration request
+   74  30.150126   172.22.0.7 → 172.22.0.8   PFCP 58 PFCP Session Deletion Request
+   75  30.150249   172.22.0.8 → 172.22.0.7   PFCP 175 PFCP Session Deletion Response
+   76  30.156356  172.22.0.10 → 172.22.0.23  NGAP/NAS-5GS 146 SACK (Ack=19, Arwnd=106496) , DownlinkNASTransport, Authentication request
+   77  30.156678  172.22.0.23 → 172.22.0.10  NGAP/NAS-5GS 146 SACK (Ack=15, Arwnd=106496) , UplinkNASTransport, Authentication response
+   78  30.158748  172.22.0.10 → 172.22.0.23  NGAP/NAS-5GS 126 SACK (Ack=20, Arwnd=106496) , DownlinkNASTransport, Security mode command
+   79  30.159095  172.22.0.23 → 172.22.0.10  NGAP/NAS-5GS 186 SACK (Ack=16, Arwnd=106496) , UplinkNASTransport
+   80  30.159287  172.22.0.10 → 172.22.0.23  NGAP 98 SACK (Ack=21, Arwnd=106496) , UEContextReleaseCommand
+   81  30.159395  172.22.0.23 → 172.22.0.10  NGAP 122 SACK (Ack=17, Arwnd=106496) , UEContextReleaseComplete
+   82  30.163274  172.22.0.10 → 172.22.0.23  NGAP/NAS-5GS 230 SACK (Ack=22, Arwnd=106496) , InitialContextSetupRequest
+   83  30.163438  172.22.0.23 → 172.22.0.10  NGAP 98 SACK (Ack=18, Arwnd=106496) , InitialContextSetupResponse
+   85  30.368021  172.22.0.23 → 172.22.0.10  NGAP/NAS-5GS 238 UplinkNASTransport, UplinkNASTransport
+   86  30.368223  172.22.0.10 → 172.22.0.23  NGAP/NAS-5GS 142 SACK (Ack=25, Arwnd=106496) , DownlinkNASTransport
+   87  30.372840   172.22.0.7 → 172.22.0.8   PFCP 638 PFCP Session Establishment Request
+   88  30.373082   172.22.0.8 → 172.22.0.7   PFCP 158 PFCP Session Establishment Response
+   89  30.373662  172.22.0.10 → 172.22.0.23  NGAP/NAS-5GS 242 PDUSessionResourceSetupRequest
+   91  30.374640  172.22.0.23 → 172.22.0.10  NGAP 102 PDUSessionResourceSetupResponse
+   92  30.375099   172.22.0.7 → 172.22.0.8   PFCP 117 PFCP Session Modification Request
+   93  30.375211   172.22.0.8 → 172.22.0.7   PFCP 63 PFCP Session Modification Response
+   94  30.528454   172.22.0.8 → 172.22.0.7   PFCP 58 PFCP Heartbeat Request
+   95  30.528568   172.22.0.7 → 172.22.0.8   PFCP 58 PFCP Heartbeat Response
+   96  30.528594   172.22.0.7 → 172.22.0.8   PFCP 58 PFCP Heartbeat Request
+   97  30.528750   172.22.0.8 → 172.22.0.7   PFCP 58 PFCP Heartbeat Response
+  101  39.404711  172.22.0.23 → 172.22.0.10  NGAP/NAS-5GS 138 InitialUEMessage, Registration request
+  102  39.405613   172.22.0.7 → 172.22.0.8   PFCP 58 PFCP Session Deletion Request
+  103  39.405704   172.22.0.8 → 172.22.0.7   PFCP 175 PFCP Session Deletion Response
+  104  39.410439  172.22.0.10 → 172.22.0.23  NGAP/NAS-5GS 146 SACK (Ack=27, Arwnd=106496) , DownlinkNASTransport, Authentication request
+  105  39.410780  172.22.0.23 → 172.22.0.10  NGAP/NAS-5GS 146 SACK (Ack=21, Arwnd=106496) , UplinkNASTransport, Authentication response
+  106  39.412888  172.22.0.10 → 172.22.0.23  NGAP/NAS-5GS 126 SACK (Ack=28, Arwnd=106496) , DownlinkNASTransport, Security mode command
+  107  39.413228  172.22.0.23 → 172.22.0.10  NGAP/NAS-5GS 186 SACK (Ack=22, Arwnd=106496) , UplinkNASTransport
+  108  39.413441  172.22.0.10 → 172.22.0.23  NGAP 98 SACK (Ack=29, Arwnd=106496) , UEContextReleaseCommand
+  109  39.413510  172.22.0.23 → 172.22.0.10  NGAP 122 SACK (Ack=23, Arwnd=106496) , UEContextReleaseComplete
+  110  39.417390  172.22.0.10 → 172.22.0.23  NGAP/NAS-5GS 230 SACK (Ack=30, Arwnd=106496) , InitialContextSetupRequest
+  111  39.417520  172.22.0.23 → 172.22.0.10  NGAP 98 SACK (Ack=24, Arwnd=106496) , InitialContextSetupResponse
+  113  39.624023  172.22.0.23 → 172.22.0.10  NGAP/NAS-5GS 238 UplinkNASTransport, UplinkNASTransport
+  114  39.624216  172.22.0.10 → 172.22.0.23  NGAP/NAS-5GS 142 SACK (Ack=33, Arwnd=106496) , DownlinkNASTransport
+  115  39.628807   172.22.0.7 → 172.22.0.8   PFCP 638 PFCP Session Establishment Request
+  116  39.629034   172.22.0.8 → 172.22.0.7   PFCP 158 PFCP Session Establishment Response
+  117  39.629605  172.22.0.10 → 172.22.0.23  NGAP/NAS-5GS 242 PDUSessionResourceSetupRequest
+  119  39.630571  172.22.0.23 → 172.22.0.10  NGAP 102 PDUSessionResourceSetupResponse
+  120  39.631010   172.22.0.7 → 172.22.0.8   PFCP 117 PFCP Session Modification Request
+  121  39.631114   172.22.0.8 → 172.22.0.7   PFCP 63 PFCP Session Modification Response
+  123  41.531221   172.22.0.8 → 172.22.0.7   PFCP 58 PFCP Heartbeat Request
+  124  41.531260   172.22.0.7 → 172.22.0.8   PFCP 58 PFCP Heartbeat Request
+  125  41.531337   172.22.0.7 → 172.22.0.8   PFCP 58 PFCP Heartbeat Response
+  126  41.531350   172.22.0.8 → 172.22.0.7   PFCP 58 PFCP Heartbeat Response
+  129  48.657533  172.22.0.23 → 172.22.0.10  NGAP/NAS-5GS 138 InitialUEMessage, Registration request
+  130  48.658533   172.22.0.7 → 172.22.0.8   PFCP 58 PFCP Session Deletion Request
+  131  48.658675   172.22.0.8 → 172.22.0.7   PFCP 175 PFCP Session Deletion Response
+  132  48.663388  172.22.0.10 → 172.22.0.23  NGAP/NAS-5GS 146 SACK (Ack=35, Arwnd=106496) , DownlinkNASTransport, Authentication request
+  133  48.663778  172.22.0.23 → 172.22.0.10  NGAP/NAS-5GS 146 SACK (Ack=27, Arwnd=106496) , UplinkNASTransport, Authentication response
+  134  48.665940  172.22.0.10 → 172.22.0.23  NGAP/NAS-5GS 126 SACK (Ack=36, Arwnd=106496) , DownlinkNASTransport, Security mode command
+  135  48.666304  172.22.0.23 → 172.22.0.10  NGAP/NAS-5GS 186 SACK (Ack=28, Arwnd=106496) , UplinkNASTransport
+  136  48.666484  172.22.0.10 → 172.22.0.23  NGAP 98 SACK (Ack=37, Arwnd=106496) , UEContextReleaseCommand
+  137  48.666566  172.22.0.23 → 172.22.0.10  NGAP 122 SACK (Ack=29, Arwnd=106496) , UEContextReleaseComplete
+  138  48.670629  172.22.0.10 → 172.22.0.23  NGAP/NAS-5GS 230 SACK (Ack=38, Arwnd=106496) , InitialContextSetupRequest
+  139  48.670754  172.22.0.23 → 172.22.0.10  NGAP 98 SACK (Ack=30, Arwnd=106496) , InitialContextSetupResponse
+  141  48.872035  172.22.0.23 → 172.22.0.10  NGAP/NAS-5GS 238 UplinkNASTransport, UplinkNASTransport
+  142  48.872210  172.22.0.10 → 172.22.0.23  NGAP/NAS-5GS 142 SACK (Ack=41, Arwnd=106496) , DownlinkNASTransport
+  143  48.877076   172.22.0.7 → 172.22.0.8   PFCP 638 PFCP Session Establishment Request
+  144  48.877257   172.22.0.8 → 172.22.0.7   PFCP 158 PFCP Session Establishment Response
+  145  48.877822  172.22.0.10 → 172.22.0.23  NGAP/NAS-5GS 242 PDUSessionResourceSetupRequest
+  147  48.878770  172.22.0.23 → 172.22.0.10  NGAP 102 PDUSessionResourceSetupResponse
+  148  48.879182   172.22.0.7 → 172.22.0.8   PFCP 117 PFCP Session Modification Request
+  149  48.879268   172.22.0.8 → 172.22.0.7   PFCP 63 PFCP Session Modification Response
+  157  52.532543   172.22.0.8 → 172.22.0.7   PFCP 58 PFCP Heartbeat Request
+  158  52.532781   172.22.0.7 → 172.22.0.8   PFCP 58 PFCP Heartbeat Response
+  159  52.532813   172.22.0.7 → 172.22.0.8   PFCP 58 PFCP Heartbeat Request
+  160  52.533019   172.22.0.8 → 172.22.0.7   PFCP 58 PFCP Heartbeat Response
+  187  63.534322   172.22.0.8 → 172.22.0.7   PFCP 58 PFCP Heartbeat Request
+  188  63.534400   172.22.0.7 → 172.22.0.8   PFCP 58 PFCP Heartbeat Request
+  189  63.534470   172.22.0.7 → 172.22.0.8   PFCP 58 PFCP Heartbeat Response
+  190  63.534616   172.22.0.8 → 172.22.0.7   PFCP 58 PFCP Heartbeat Response
+  217  74.534863   172.22.0.8 → 172.22.0.7   PFCP 58 PFCP Heartbeat Request
+  218  74.535155   172.22.0.7 → 172.22.0.8   PFCP 58 PFCP Heartbeat Response
+  219  74.535188   172.22.0.7 → 172.22.0.8   PFCP 58 PFCP Heartbeat Request
+  220  74.535230   172.22.0.8 → 172.22.0.7   PFCP 58 PFCP Heartbeat Response
+  245  85.536458   172.22.0.8 → 172.22.0.7   PFCP 58 PFCP Heartbeat Request
+  246  85.536614   172.22.0.7 → 172.22.0.8   PFCP 58 PFCP Heartbeat Response
+  247  85.536643   172.22.0.7 → 172.22.0.8   PFCP 58 PFCP Heartbeat Request
+  248  85.536690   172.22.0.8 → 172.22.0.7   PFCP 58 PFCP Heartbeat Response
+  275  96.537823   172.22.0.8 → 172.22.0.7   PFCP 58 PFCP Heartbeat Request
+  276  96.537992   172.22.0.7 → 172.22.0.8   PFCP 58 PFCP Heartbeat Response
+  277  96.538023   172.22.0.7 → 172.22.0.8   PFCP 58 PFCP Heartbeat Request
+  278  96.538066   172.22.0.8 → 172.22.0.7   PFCP 58 PFCP Heartbeat Response

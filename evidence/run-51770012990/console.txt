@@ -1,0 +1,263 @@
+
+== 10:24:39 Host prerequisites
+
+== 10:24:39 Images (pinned by digest)
+ghcr.io/herlesupreeth/docker_open5gs@sha256:7c92cd60d40a3e41a2d6e211f297010851b60310a2237eb91d2501395c797766
+ghcr.io/herlesupreeth/docker_ueransim@sha256:cb0ccd058a5a4f11ba0d1721c848c7406a815c3fa68ff3416f324776f359f2b6
+date_utc: 2026-12-25T10:25:01Z
+kernel: 7.0.0-1018-aws
+cpus: 4
+os: Ubuntu 24.04.5 LTS
+docker: 28.0.4
+docker_open5gs commit: da68435950ae1a761e5d812aace5b6281b855da2
+open5gs image: ghcr.io/herlesupreeth/docker_open5gs@sha256:7c92cd60d40a3e41a2d6e211f297010851b60310a2237eb91d2501395c797766
+ueransim image: ghcr.io/herlesupreeth/docker_ueransim@sha256:cb0ccd058a5a4f11ba0d1721c848c7406a815c3fa68ff3416f324776f359f2b6
+
+== 10:25:01 Core network
+ mongo Pulling 
+ 40d16f30db40 Pulling fs layer 
+ c0ad2d19a4ba Pulling fs layer 
+ 48a16a34f70d Pulling fs layer 
+ 2f97e51c878f Pulling fs layer 
+ 5c0db6993533 Pulling fs layer 
+ 3ef7422b83eb Pulling fs layer 
+ 75cc5d84ff55 Pulling fs layer 
+ 99e079574d2f Pulling fs layer 
+ 5c0db6993533 Waiting 
+ 3ef7422b83eb Waiting 
+ 75cc5d84ff55 Waiting 
+ 99e079574d2f Waiting 
+ 2f97e51c878f Waiting 
+ 48a16a34f70d Downloading [>                                                  ]  15.74kB/1.515MB
+ c0ad2d19a4ba Downloading [==================================================>]  1.783kB/1.783kB
+ c0ad2d19a4ba Verifying Checksum 
+ c0ad2d19a4ba Download complete 
+ 40d16f30db40 Downloading [>                                                  ]  310.7kB/29.74MB
+ 48a16a34f70d Verifying Checksum 
+ 48a16a34f70d Download complete 
+ 40d16f30db40 Verifying Checksum 
+ 40d16f30db40 Download complete 
+ 40d16f30db40 Extracting [>                                                  ]  327.7kB/29.74MB
+ 2f97e51c878f Downloading [>                                                  ]  15.74kB/898.2kB
+ 40d16f30db40 Extracting [=============>                                     ]  8.192MB/29.74MB
+ 5c0db6993533 Downloading [==================================================>]     116B/116B
+ 5c0db6993533 Download complete 
+ 2f97e51c878f Downloading [==================================================>]  898.2kB/898.2kB
+ 2f97e51c878f Verifying Checksum 
+ 2f97e51c878f Download complete 
+ 3ef7422b83eb Downloading [==================================================>]     263B/263B
+ 3ef7422b83eb Verifying Checksum 
+ 3ef7422b83eb Download complete 
+ 40d16f30db40 Extracting [==========================>                        ]  16.06MB/29.74MB
+ 40d16f30db40 Extracting [==========================================>        ]  25.56MB/29.74MB
+ 99e079574d2f Downloading [==================================>                ]  3.499kB/5.006kB
+ 99e079574d2f Downloading [==================================================>]  5.006kB/5.006kB
+ 99e079574d2f Verifying Checksum 
+ 99e079574d2f Download complete 
+ 75cc5d84ff55 Downloading [>                                                  ]  534.1kB/246.7MB
+ 40d16f30db40 Extracting [===============================================>   ]  28.18MB/29.74MB
+ 75cc5d84ff55 Downloading [========>                                          ]   39.5MB/246.7MB
+ 40d16f30db40 Extracting [==================================================>]  29.74MB/29.74MB
+ 75cc5d84ff55 Downloading [================>                                  ]  83.36MB/246.7MB
+ 40d16f30db40 Pull complete 
+ c0ad2d19a4ba Extracting [==================================================>]  1.783kB/1.783kB
+ c0ad2d19a4ba Extracting [==================================================>]  1.783kB/1.783kB
+ c0ad2d19a4ba Pull complete 
+ 48a16a34f70d Extracting [=>                                                 ]  32.77kB/1.515MB
+ 48a16a34f70d Extracting [==================================================>]  1.515MB/1.515MB
+ 75cc5d84ff55 Downloading [=========================>                         ]  127.2MB/246.7MB
+ 48a16a34f70d Pull complete 
+ 2f97e51c878f Extracting [=>                                                 ]  32.77kB/898.2kB
+ 2f97e51c878f Extracting [==================================================>]  898.2kB/898.2kB
+ 2f97e51c878f Extracting [==================================================>]  898.2kB/898.2kB
+ 2f97e51c878f Pull complete 
+ 5c0db6993533 Extracting [==================================================>]     116B/116B
+ 5c0db6993533 Extracting [==================================================>]     116B/116B
+ 5c0db6993533 Pull complete 
+ 3ef7422b83eb Extracting [==================================================>]     263B/263B
+ 3ef7422b83eb Extracting [==================================================>]     263B/263B
+ 3ef7422b83eb Pull complete 
+ 75cc5d84ff55 Downloading [====================================>              ]  180.6MB/246.7MB
+ 75cc5d84ff55 Downloading [===============================================>   ]  234.5MB/246.7MB
+ 75cc5d84ff55 Verifying Checksum 
+ 75cc5d84ff55 Download complete 
+ 75cc5d84ff55 Extracting [>                                                  ]  557.1kB/246.7MB
+ 75cc5d84ff55 Extracting [==>                                                ]  11.14MB/246.7MB
+ 75cc5d84ff55 Extracting [====>                                              ]  21.73MB/246.7MB
+ 75cc5d84ff55 Extracting [======>                                            ]  31.75MB/246.7MB
+ 75cc5d84ff55 Extracting [========>                                          ]  43.45MB/246.7MB
+ 75cc5d84ff55 Extracting [==========>                                        ]  50.69MB/246.7MB
+ 75cc5d84ff55 Extracting [============>                                      ]  64.06MB/246.7MB
+ 75cc5d84ff55 Extracting [================>                                  ]  80.22MB/246.7MB
+ 75cc5d84ff55 Extracting [==================>                                ]  93.59MB/246.7MB
+ 75cc5d84ff55 Extracting [=====================>                             ]  105.3MB/246.7MB
+ 75cc5d84ff55 Extracting [=======================>                           ]  115.3MB/246.7MB
+ 75cc5d84ff55 Extracting [=========================>                         ]  127.6MB/246.7MB
+ 75cc5d84ff55 Extracting [===========================>                       ]  135.4MB/246.7MB
+ 75cc5d84ff55 Extracting [=============================>                     ]  145.9MB/246.7MB
+ 75cc5d84ff55 Extracting [===============================>                   ]  155.4MB/246.7MB
+ 75cc5d84ff55 Extracting [=================================>                 ]  164.3MB/246.7MB
+ 75cc5d84ff55 Extracting [===================================>               ]  174.4MB/246.7MB
+ 75cc5d84ff55 Extracting [=====================================>             ]  186.6MB/246.7MB
+ 75cc5d84ff55 Extracting [=======================================>           ]  195.5MB/246.7MB
+ 75cc5d84ff55 Extracting [==========================================>        ]  210.6MB/246.7MB
+ 75cc5d84ff55 Extracting [=============================================>     ]  222.8MB/246.7MB
+ 75cc5d84ff55 Extracting [===============================================>   ]  233.4MB/246.7MB
+ 75cc5d84ff55 Extracting [=================================================> ]  242.3MB/246.7MB
+ 75cc5d84ff55 Extracting [=================================================> ]  246.2MB/246.7MB
+ 75cc5d84ff55 Extracting [==================================================>]  246.7MB/246.7MB
+ 75cc5d84ff55 Pull complete 
+ 99e079574d2f Extracting [==================================================>]  5.006kB/5.006kB
+ 99e079574d2f Extracting [==================================================>]  5.006kB/5.006kB
+ 99e079574d2f Pull complete 
+ mongo Pulled 
+ Network docker_open5gs_default  Creating
+ Network docker_open5gs_default  Created
+ Volume "docker_open5gs_mongodbdata"  Creating
+ Volume "docker_open5gs_mongodbdata"  Created
+ Container mongo  Creating
+ Container nrf  Creating
+ Container mongo  Created
+ Container nrf  Created
+ Container scp  Creating
+ Container scp  Created
+ Container nssf  Creating
+ Container ausf  Creating
+ Container udm  Creating
+ Container pcf  Creating
+ Container bsf  Creating
+ Container udr  Creating
+ Container bsf  Created
+ Container nssf  Created
+ Container udm  Created
+ Container ausf  Created
+ Container pcf  Created
+ Container udr  Created
+ Container amf  Creating
+ Container amf  Created
+ Container smf  Creating
+ Container smf  Created
+ Container upf  Creating
+ Container upf  Created
+ Container nrf  Starting
+ Container mongo  Starting
+ Container mongo  Started
+ Container nrf  Started
+ Container scp  Starting
+ Container scp  Started
+ Container udm  Starting
+ Container bsf  Starting
+ Container pcf  Starting
+ Container udr  Starting
+ Container nssf  Starting
+ Container ausf  Starting
+ Container ausf  Started
+ Container bsf  Started
+ Container pcf  Started
+ Container udm  Started
+ Container udr  Started
+ Container amf  Starting
+ Container nssf  Started
+ Container amf  Started
+ Container smf  Starting
+ Container smf  Started
+ Container upf  Starting
+ Container upf  Started
+ok: MongoDB answers
+ok: SMF-UPF association (N4)
+ok: AMF listens on N2
+
+== 10:25:13 Test subscriber (public upstream lab values)
+
+== 10:25:13 Capture on the core bridge (N2, N3, N4)
+
+== 10:25:15 gNB
+time="2026-12-25T10:25:15Z" level=warning msg="Found orphan containers ([upf smf amf bsf udm udr pcf nssf ausf scp nrf mongo]) for this project. If you removed or renamed this service in your compose file, you can run this command with the --remove-orphans flag to clean it up."
+ Container nr_gnb  Creating
+ Container nr_gnb  Created
+ Container nr_gnb  Starting
+ Container nr_gnb  Started
+ok: NG Setup
+
+== 10:25:16 E01/E02: 5 UE registrations and PDU sessions
+time="2026-12-25T10:25:16Z" level=warning msg="Found orphan containers ([nr_gnb upf smf amf bsf udm udr pcf nssf ausf scp nrf mongo]) for this project. If you removed or renamed this service in your compose file, you can run this command with the --remove-orphans flag to clean it up."
+ Container nr_ue  Creating
+ Container nr_ue  Created
+ Container nr_ue  Starting
+ Container nr_ue  Started
+ok: cycle 1 session up
+time="2026-12-25T10:25:36Z" level=warning msg="Found orphan containers ([nr_gnb upf smf amf bsf udm udr pcf nssf ausf scp nrf mongo]) for this project. If you removed or renamed this service in your compose file, you can run this command with the --remove-orphans flag to clean it up."
+ Container nr_ue  Creating
+ Container nr_ue  Created
+ Container nr_ue  Starting
+ Container nr_ue  Started
+ok: cycle 2 session up
+time="2026-12-25T10:25:45Z" level=warning msg="Found orphan containers ([nr_gnb upf smf amf bsf udm udr pcf nssf ausf scp nrf mongo]) for this project. If you removed or renamed this service in your compose file, you can run this command with the --remove-orphans flag to clean it up."
+ Container nr_ue  Creating
+ Container nr_ue  Created
+ Container nr_ue  Starting
+ Container nr_ue  Started
+ok: cycle 3 session up
+time="2026-12-25T10:25:54Z" level=warning msg="Found orphan containers ([nr_gnb upf smf amf bsf udm udr pcf nssf ausf scp nrf mongo]) for this project. If you removed or renamed this service in your compose file, you can run this command with the --remove-orphans flag to clean it up."
+ Container nr_ue  Creating
+ Container nr_ue  Created
+ Container nr_ue  Starting
+ Container nr_ue  Started
+ok: cycle 4 session up
+time="2026-12-25T10:26:03Z" level=warning msg="Found orphan containers ([nr_gnb upf smf amf bsf udm udr pcf nssf ausf scp nrf mongo]) for this project. If you removed or renamed this service in your compose file, you can run this command with the --remove-orphans flag to clean it up."
+ Container nr_ue  Creating
+ Container nr_ue  Created
+ Container nr_ue  Starting
+ Container nr_ue  Started
+ok: cycle 5 session up
+3: uesimtun0    inet 192.168.100.6/32 scope global uesimtun0\       valid_lft forever preferred_lft forever
+
+== 10:26:05 E03: user-plane ping, then the same ping outside the tunnel
+
+--- 172.30.0.100 ping statistics ---
+50 packets transmitted, 50 received, 0% packet loss, time 50191ms
+rtt min/avg/max/mdev = 0.502/0.796/1.513/0.266 ms
+50/50 replies written to /home/runner/work/cloud-native-5g-core-network/cloud-native-5g-core-network/evidence/run-51770012990/ping.csv
+ok: the data network is unreachable without the 5G tunnel
+Wrote protocol observations to /home/runner/work/cloud-native-5g-core-network/cloud-native-5g-core-network/evidence/run-51770012990/protocols.tsv. Field availability varies by tshark version.
+{
+  "measurement_status": "measured",
+  "ping": {
+    "received": 50,
+    "rtt_min_ms": 0.502,
+    "rtt_mean_ms": 0.79652,
+    "rtt_median_ms": 0.6575,
+    "rtt_max_ms": 1.51,
+    "rtt_p95_ms": 1.4,
+    "sent": 50,
+    "packet_loss_percent": 0.0
+  }
+}
+
+== 10:26:58 E04: TCP throughput
+
+== 10:27:43 E05: UPF restart under a continuous ping
+
+--- 172.30.0.100 ping statistics ---
+400 packets transmitted, 399 received, 0.25% packet loss, time 82279ms
+rtt min/avg/max/mdev = 0.333/0.724/1.505/0.269 ms
+399/400 replies written to /home/runner/work/cloud-native-5g-core-network/cloud-native-5g-core-network/evidence/run-51770012990/recovery.csv
+
+== 10:29:05 Report
+# Measured results
+
+Run of 2026-12-25T10:25:01Z. Simulated radio (UERANSIM), all functions on one host.
+
+| Metric | Result | Experiment |
+|---|---|---|
+| UE registration success | 5/5 | E01 |
+| PDU session success | 5/5 | E02 |
+| Median time from UE start to registration | 16 ms | E01 |
+| Median time from UE start to PDU session | 234 ms | E02 |
+| Median RTT | 0.66 ms | E03 |
+| 95th percentile RTT | 1.40 ms | E03 |
+| Packet loss | 0.0 % (0/50) | E03 |
+| Data network unreachable outside the tunnel | yes | E03 |
+| TCP throughput, uplink | 851.98 Mbps | E04 |
+| TCP throughput, downlink | 1009.24 Mbps | E04 |
+| Traffic interruption after UPF restart | 0.42 s | E05 |

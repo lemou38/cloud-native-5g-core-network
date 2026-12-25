@@ -1,0 +1,11 @@
+open5gs> 
+open5gs> | | | | | | | {
+  acknowledged: true,
+  insertedId: ObjectId('6b2e4489829c96aeac4c9d18'),
+  matchedCount: 0,
+  modifiedCount: 0,
+  upsertedCount: 1
+}
+open5gs> subscribers in database: 1
+
+open5gs> 
