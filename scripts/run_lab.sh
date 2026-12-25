@@ -1,13 +1,13 @@
 #!/usr/bin/env bash
 # Deploy the 5G SA core + UERANSIM and run experiments E01-E05 on a Linux host.
 # Every number comes from this run; a failed step stays visible as failed.
-# Usage: bash scripts/run_lab.sh [EVIDENCE_DIR]     (CYCLES=5 UE registrations)
+# Usage: bash scripts/run_lab.sh [EVIDENCE_DIR]     (CYCLES=10 registrations, RESTARTS=5)
 set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 S="$ROOT/scripts"; UP="$ROOT/vendor/docker_open5gs"
 mkdir -p "${1:-$ROOT/results/lab-$(date -u +%Y%m%dT%H%M%SZ)}"
 EV="$(cd "${1:-$(ls -td "$ROOT"/results/lab-* | head -1)}" && pwd)"
-CYCLES="${CYCLES:-5}"
+CYCLES="${CYCLES:-10}"; RESTARTS="${RESTARTS:-5}"
 SUDO=(); [[ $EUID -eq 0 ]] || SUDO=(sudo)
 N6_NET=lab_n6; DN_IP=172.30.0.100
 REG=ghcr.io/herlesupreeth
@@ -28,7 +28,7 @@ collect() {
   stop_capture
   mkdir -p "$EV/logs"
   docker ps -a --format 'table {{.Names}}\t{{.Image}}\t{{.Status}}' > "$EV/docker_ps.txt" 2>&1 || true
-  for f in amf smf upf; do "${SUDO[@]}" cat "$UP/log/$f.log" > "$EV/logs/$f.txt" 2>/dev/null || true; done
+  for f in amf smf upf nrf udr pcf; do "${SUDO[@]}" cat "$UP/log/$f.log" > "$EV/logs/$f.txt" 2>/dev/null || true; done
   for c in nr_gnb nr_ue amf smf upf dn; do docker logs "$c" > "$EV/logs/$c.container.txt" 2>&1 || true; done
 }
 trap collect EXIT
@@ -48,8 +48,14 @@ docker pull -q "$UERANSIM"; docker tag "$UERANSIM" docker_ueransim
 } | tee "$EV/environment.txt"
 
 log 'Core network'
-docker compose -f sa-deploy.yaml up -d mongo nrf scp ausf udr udm pcf bsf nssf amf smf upf
+# MongoDB first: UDR and PCF retry only after ~10 s if the database is not ready,
+# and a UE arriving meanwhile is rejected (seen in run 51770012990).
+docker compose -f sa-deploy.yaml up -d mongo
 wait_for 60 'MongoDB answers' docker exec mongo mongosh --quiet --eval 'db.runCommand({ping:1})' || die 'MongoDB'
+docker compose -f sa-deploy.yaml up -d nrf scp ausf udr udm pcf bsf nssf amf smf upf
+for nf in ausf udr udm pcf nssf amf smf; do
+  wait_for 60 "$nf registered with the NRF" file_has "$nf.log" 'NF registered \[Heartbeat' || die "$nf not registered with the NRF"
+done
 wait_for 90 'SMF-UPF association (N4)' file_has smf.log 'PFCP associated' || die 'no PFCP association between SMF and UPF'
 wait_for 60 'AMF listens on N2' file_has amf.log 'ngap_server' || die 'AMF does not listen for NGAP'
 
@@ -116,10 +122,14 @@ for d in uplink downlink; do
   sleep 2
 done
 
-log 'E05: UPF restart under a continuous ping'
-INTERVAL=0.2 bash "$S/benchmark.sh" "$DN_IP" 400 "$EV/recovery.csv" uesimtun0 nr_ue & P=$!
-sleep 10; date -u +%s.%N > "$EV/upf_restart_epoch.txt"
-docker restart -t 1 upf >/dev/null; wait "$P" || true
+log "E05: $RESTARTS UPF restarts under a continuous ping"
+INTERVAL=0.2 bash "$S/benchmark.sh" "$DN_IP" $((50 + RESTARTS * 75)) "$EV/recovery.csv" uesimtun0 nr_ue & P=$!
+sleep 8
+for ((i = 1; i <= RESTARTS; i++)); do
+  date -u +%s.%N >> "$EV/upf_restart_epoch.txt"
+  docker restart -t 1 upf >/dev/null; sleep 14
+done
+wait "$P" || true
 if [[ -z "$(tail -n 25 "$EV/recovery.csv" | grep ',received' || true)" ]]; then
   echo 'No automatic recovery: restarting the UE'
   date -u +%s.%N > "$EV/ue_restart_epoch.txt"

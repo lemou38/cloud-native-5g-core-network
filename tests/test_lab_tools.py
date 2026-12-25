@@ -38,9 +38,13 @@ class TestLabTools(unittest.TestCase):
     def test_recovery(self):
         with tempfile.TemporaryDirectory() as d:
             p=write(d,parse_ping(RAW,'x'))
-            self.assertEqual(recovery(p,1700000000.5)['outage_s'],2.0)
-            self.assertFalse(recovery(p,1700000003)['recovered'])
+            self.assertEqual(recovery(p,[1700000000.5])['restarts'],[{'recovered':True,'outage_s':2.0}])
+            self.assertFalse(recovery(p,[1700000003])['restarts'][0]['recovered'])
+            # silent until the next restart: not recovered
+            self.assertFalse(recovery(p,[1700000002.5,1700000009])['restarts'][0]['recovered'])
     def test_ue_cycle(self):
         c=ue_cycle('[2026-01-01 10:00:00.000] [nas] [info] start\n[2026-01-01 10:00:00.250] [nas] [info] Initial Registration is successful\n')
-        self.assertEqual((c['registration_ms'],c['pdu_session']),(250,False))
+        self.assertEqual((c['registration_ms'],c['pdu_session'],c['first_attempt']),(250,False,True))
+        c=ue_cycle('[2026-01-01 10:00:00.000] Initial Registration failed [X]\n[2026-01-01 10:00:10.000] Initial Registration is successful\n')
+        self.assertEqual((c['registered'],c['first_attempt']),(True,False))
 if __name__=='__main__':unittest.main()

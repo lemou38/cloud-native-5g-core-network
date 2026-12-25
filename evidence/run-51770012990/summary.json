@@ -12,30 +12,35 @@
   "ue_cycles": [
     {
       "registered": true,
+      "first_attempt": false,
       "pdu_session": true,
       "registration_ms": 10026,
       "pdu_session_ms": 10245
     },
     {
       "registered": true,
+      "first_attempt": true,
       "pdu_session": true,
       "registration_ms": 14,
       "pdu_session_ms": 228
     },
     {
       "registered": true,
+      "first_attempt": true,
       "pdu_session": true,
       "registration_ms": 16,
       "pdu_session_ms": 234
     },
     {
       "registered": true,
+      "first_attempt": true,
       "pdu_session": true,
       "registration_ms": 14,
       "pdu_session_ms": 234
     },
     {
       "registered": true,
+      "first_attempt": true,
       "pdu_session": true,
       "registration_ms": 16,
       "pdu_session_ms": 230
@@ -62,8 +67,12 @@
   "upf_restart": {
     "probes": 400,
     "lost": 1,
-    "recovered": true,
-    "outage_s": 0.42
+    "restarts": [
+      {
+        "recovered": true,
+        "outage_s": 0.42
+      }
+    ]
   },
   "negative_control_isolated": true,
   "captured_packets": {
