@@ -1,5 +1,15 @@
 # Deployment runbook
 
+**Automated path (tested):** `bash scripts/bootstrap.sh`, then `bash scripts/run_lab.sh`, on Ubuntu 24.04 with Docker, `tshark`, `tcpdump` and `iperf3`. It uses the upstream files `sa-deploy.yaml`, `nr-gnb.yaml` and `nr-ue.yaml`, with the commit and the Open5GS/UERANSIM images pinned. Before running it again on the same host, clean up:
+
+```bash
+docker rm -f dn nr_ue nr_gnb
+(cd vendor/docker_open5gs && docker compose -f sa-deploy.yaml down -v)
+docker network rm lab_n6
+```
+
+The sections below describe the manual path.
+
 ## 1. Host
 
 Use a Linux VM with at least 4 vCPU, 8 GiB RAM and 40 GiB disk (recommended lab sizing, not vendor minimum). Enable virtualization and Internet access. Install Docker Engine + Docker Compose plugin from the official Docker Ubuntu documentation: https://docs.docker.com/engine/install/ubuntu/ .
