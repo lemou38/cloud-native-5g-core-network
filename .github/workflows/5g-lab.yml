@@ -1,0 +1,45 @@
+name: 5G lab
+# Real deployment of Open5GS + UERANSIM on a GitHub-hosted Linux machine.
+on:
+  workflow_dispatch:
+  push:
+    branches: ['lab/**']
+    paths: ['scripts/**', '.github/workflows/5g-lab.yml']
+permissions:
+  contents: write
+concurrency:
+  group: 5g-lab-${{ github.ref }}
+jobs:
+  lab:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install tools and SCTP
+        run: |
+          echo 'wireshark-common wireshark-common/install-setuid boolean false' | sudo debconf-set-selections
+          sudo apt-get update -q
+          sudo DEBIAN_FRONTEND=noninteractive apt-get install -yq tshark tcpdump iperf3
+          sudo modprobe sctp || sudo apt-get install -yq "linux-modules-extra-$(uname -r)"
+      - run: bash scripts/preflight.sh
+      - run: bash scripts/bootstrap.sh
+      - name: Run experiments E01-E05
+        run: set -o pipefail; mkdir -p evidence/run-${{ github.run_id }}; bash scripts/run_lab.sh evidence/run-${{ github.run_id }} 2>&1 | tee evidence/run-${{ github.run_id }}/console.txt
+      - name: Show results
+        if: always()
+        run: cat evidence/run-${{ github.run_id }}/SUMMARY.md >> "$GITHUB_STEP_SUMMARY" || echo 'No results produced' >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: evidence-${{ github.run_id }}
+          path: evidence/run-${{ github.run_id }}
+      - name: Commit the evidence to the lab branch
+        if: always() && startsWith(github.ref, 'refs/heads/lab/')
+        run: |
+          sudo chown -R "$USER" evidence
+          find evidence -size +5M -delete
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -f evidence
+          git commit -m "Add raw evidence of 5G lab run ${{ github.run_id }}"
+          git pull --rebase && git push

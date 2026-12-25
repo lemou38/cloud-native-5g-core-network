@@ -1,0 +1,8 @@
+date_utc: 2026-12-25T10:32:11Z
+kernel: 7.0.0-1020-azure
+cpus: 4
+os: Ubuntu 24.04.5 LTS
+docker: 28.0.4
+docker_open5gs commit: da68435950ae1a761e5d812aace5b6281b855da2
+open5gs image: ghcr.io/herlesupreeth/docker_open5gs@sha256:7c92cd60d40a3e41a2d6e211f297010851b60310a2237eb91d2501395c797766
+ueransim image: ghcr.io/herlesupreeth/docker_ueransim@sha256:cb0ccd058a5a4f11ba0d1721c848c7406a815c3fa68ff3416f324776f359f2b6

@@ -1,17 +1,24 @@
 #!/usr/bin/env python3
 """Analyze measured ICMP RTT and optional iperf3 JSON; no synthetic results."""
-import argparse,csv,json,statistics,math
+import argparse,csv,json,statistics,math,sys
 from pathlib import Path
 
 def summarize_ping(path, expected=None):
     with open(path,newline='',encoding='utf-8') as f:
         rows=list(csv.DictReader(f))
     vals=[float(r['rtt_ms']) for r in rows if r.get('rtt_ms')]
-    if not vals: raise ValueError('No ICMP replies found: check tunnel and capture')
-    out={'received':len(vals),'rtt_min_ms':min(vals),'rtt_mean_ms':statistics.mean(vals),
-         'rtt_median_ms':statistics.median(vals),'rtt_max_ms':max(vals),
-         'rtt_p95_ms':sorted(vals)[max(0, math.ceil(.95*len(vals))-1)]}
-    if expected is not None:
+    # Current CSVs hold a row per probe sent, so loss needs no extra argument.
+    if expected is None and rows and 'status' in rows[0]: expected=len(rows)
+    if not vals and not expected: raise ValueError('No ICMP replies found: check tunnel and capture')
+    out={'received':len(vals)}
+    if vals:
+        out.update(rtt_min_ms=min(vals),rtt_mean_ms=statistics.mean(vals),
+            rtt_median_ms=statistics.median(vals),rtt_max_ms=max(vals),
+            rtt_p95_ms=sorted(vals)[max(0, math.ceil(.95*len(vals))-1)])
+    if expected is None:
+        out['packet_loss_percent']=None
+        print('Warning: number of probes unknown, packet loss not computed (use --sent)',file=sys.stderr)
+    else:
         if expected < len(vals): raise ValueError('Expected count below received count')
         out.update(sent=expected,packet_loss_percent=round(100*(expected-len(vals))/expected,2))
     return out

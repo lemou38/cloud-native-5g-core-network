@@ -1,0 +1,49 @@
+Deploying component: 'ueransim-gnb'
+[?2004h]0;root@5d6d8937eb4a: /UERANSIM/buildroot@5d6d8937eb4a:/UERANSIM/build# UERANSIM v3.2.6
+[2026-12-25 10:25:15.725] [sctp] [[32minfo[m] Trying to establish SCTP connection... (172.22.0.10:38412)
+[2026-12-25 10:25:15.726] [sctp] [[32minfo[m] SCTP connection established (172.22.0.10:38412)
+[2026-12-25 10:25:15.726] [sctp] [[36mdebug[m] SCTP association setup ascId[6]
+[2026-12-25 10:25:15.726] [ngap] [[36mdebug[m] Sending NG Setup Request
+[2026-12-25 10:25:15.731] [ngap] [[36mdebug[m] NG Setup Response received
+[2026-12-25 10:25:15.731] [ngap] [[32minfo[m] NG Setup procedure is successful
+[2026-12-25 10:25:16.887] [rrc] [[36mdebug[m] UE[1] new signal detected
+[2026-12-25 10:25:16.888] [rrc] [[32minfo[m] RRC Setup for UE[1]
+[2026-12-25 10:25:16.888] [ngap] [[36mdebug[m] Initial NAS message received from UE[1]
+[2026-12-25 10:25:16.891] [ngap] [[36mdebug[m] UE Context Release Command received
+[2026-12-25 10:25:16.891] [rrc] [[32minfo[m] Releasing RRC connection for UE[1]
+[2026-12-25 10:25:26.897] [rrc] [[32minfo[m] RRC Setup for UE[1]
+[2026-12-25 10:25:26.897] [ngap] [[36mdebug[m] Initial NAS message received from UE[1]
+[2026-12-25 10:25:26.913] [ngap] [[36mdebug[m] Initial Context Setup Request received
+[2026-12-25 10:25:27.126] [ngap] [[32minfo[m] PDU session resource(s) setup for UE[1] count[1]
+[2026-12-25 10:25:30.017] [rls] [[36mdebug[m] UE[1] signal lost
+[2026-12-25 10:25:36.271] [rrc] [[36mdebug[m] UE[2] new signal detected
+[2026-12-25 10:25:36.272] [rrc] [[32minfo[m] RRC Setup for UE[2]
+[2026-12-25 10:25:36.272] [ngap] [[36mdebug[m] Initial NAS message received from UE[2]
+[2026-12-25 10:25:36.281] [ngap] [[36mdebug[m] UE Context Release Command received
+[2026-12-25 10:25:36.281] [rrc] [[32minfo[m] Releasing RRC connection for UE[1]
+[2026-12-25 10:25:36.285] [ngap] [[36mdebug[m] Initial Context Setup Request received
+[2026-12-25 10:25:36.492] [ngap] [[32minfo[m] PDU session resource(s) setup for UE[2] count[1]
+[2026-12-25 10:25:40.097] [rls] [[36mdebug[m] UE[2] signal lost
+[2026-12-25 10:25:45.530] [rrc] [[36mdebug[m] UE[3] new signal detected
+[2026-12-25 10:25:45.530] [rrc] [[32minfo[m] RRC Setup for UE[3]
+[2026-12-25 10:25:45.531] [ngap] [[36mdebug[m] Initial NAS message received from UE[3]
+[2026-12-25 10:25:45.541] [ngap] [[36mdebug[m] UE Context Release Command received
+[2026-12-25 10:25:45.541] [rrc] [[32minfo[m] Releasing RRC connection for UE[2]
+[2026-12-25 10:25:45.545] [ngap] [[36mdebug[m] Initial Context Setup Request received
+[2026-12-25 10:25:45.756] [ngap] [[32minfo[m] PDU session resource(s) setup for UE[3] count[1]
+[2026-12-25 10:25:49.361] [rls] [[36mdebug[m] UE[3] signal lost
+[2026-12-25 10:25:54.785] [rrc] [[36mdebug[m] UE[4] new signal detected
+[2026-12-25 10:25:54.786] [rrc] [[32minfo[m] RRC Setup for UE[4]
+[2026-12-25 10:25:54.786] [ngap] [[36mdebug[m] Initial NAS message received from UE[4]
+[2026-12-25 10:25:54.795] [ngap] [[36mdebug[m] UE Context Release Command received
+[2026-12-25 10:25:54.795] [rrc] [[32minfo[m] Releasing RRC connection for UE[3]
+[2026-12-25 10:25:54.799] [ngap] [[36mdebug[m] Initial Context Setup Request received
+[2026-12-25 10:25:55.012] [ngap] [[32minfo[m] PDU session resource(s) setup for UE[4] count[1]
+[2026-12-25 10:25:57.521] [rls] [[36mdebug[m] UE[4] signal lost
+[2026-12-25 10:26:04.038] [rrc] [[36mdebug[m] UE[5] new signal detected
+[2026-12-25 10:26:04.039] [rrc] [[32minfo[m] RRC Setup for UE[5]
+[2026-12-25 10:26:04.039] [ngap] [[36mdebug[m] Initial NAS message received from UE[5]
+[2026-12-25 10:26:04.048] [ngap] [[36mdebug[m] UE Context Release Command received
+[2026-12-25 10:26:04.048] [rrc] [[32minfo[m] Releasing RRC connection for UE[4]
+[2026-12-25 10:26:04.052] [ngap] [[36mdebug[m] Initial Context Setup Request received
+[2026-12-25 10:26:04.260] [ngap] [[32minfo[m] PDU session resource(s) setup for UE[5] count[1]

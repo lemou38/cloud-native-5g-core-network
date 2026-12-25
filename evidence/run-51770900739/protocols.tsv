@@ -1,0 +1,343 @@
+frame.number	frame.time_relative	frame.protocols	ip.src	ip.dst	ngap.procedureCode	pfcp.msg_type
+1	0.000000000	eth:ethertype:ip:udp:pfcp	172.22.0.7	172.22.0.8		1
+2	0.000000000	eth:ethertype:ip:udp:pfcp	172.22.0.8	172.22.0.7		1
+3	0.000060000	eth:ethertype:ip:udp:pfcp	172.22.0.7	172.22.0.8		2
+4	0.000061000	eth:ethertype:ip:udp:pfcp	172.22.0.8	172.22.0.7		2
+9	1.779201000	eth:ethertype:ip:sctp:ngap:ngap	172.22.0.23	172.22.0.10	21	
+11	1.785012000	eth:ethertype:ip:sctp:ngap:ngap	172.22.0.10	172.22.0.23	21	
+13	2.992972000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.23	172.22.0.10	15	
+14	2.996496000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.10	172.22.0.23	4	
+15	2.996835000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.23	172.22.0.10	46	
+16	3.000482000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.10	172.22.0.23	4	
+17	3.000798000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.23	172.22.0.10	46	
+18	3.002650000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.10	172.22.0.23	4	
+19	3.002979000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.23	172.22.0.10	46	
+20	3.007900000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.10	172.22.0.23	14	
+21	3.008011000	eth:ethertype:ip:sctp:ngap:ngap	172.22.0.23	172.22.0.10	14	
+23	3.210118000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs:ngap:ngap:nas-5gs	172.22.0.23	172.22.0.10	46,46	
+24	3.210406000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.10	172.22.0.23	4	
+25	3.216392000	eth:ethertype:ip:udp:pfcp	172.22.0.7	172.22.0.8		50
+26	3.216688000	eth:ethertype:ip:udp:pfcp	172.22.0.8	172.22.0.7		51
+27	3.217466000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.10	172.22.0.23	29	
+29	3.218347000	eth:ethertype:ip:sctp:ngap:ngap	172.22.0.23	172.22.0.10	29	
+30	3.218792000	eth:ethertype:ip:udp:pfcp	172.22.0.7	172.22.0.8		52
+31	3.218865000	eth:ethertype:ip:udp:pfcp	172.22.0.8	172.22.0.7		53
+35	11.000775000	eth:ethertype:ip:udp:pfcp	172.22.0.8	172.22.0.7		1
+36	11.000813000	eth:ethertype:ip:udp:pfcp	172.22.0.7	172.22.0.8		1
+37	11.000863000	eth:ethertype:ip:udp:pfcp	172.22.0.8	172.22.0.7		2
+38	11.000864000	eth:ethertype:ip:udp:pfcp	172.22.0.7	172.22.0.8		2
+39	12.316004000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.23	172.22.0.10	15	
+40	12.316987000	eth:ethertype:ip:udp:pfcp	172.22.0.7	172.22.0.8		54
+41	12.317095000	eth:ethertype:ip:udp:pfcp	172.22.0.8	172.22.0.7		55
+42	12.322240000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.10	172.22.0.23	4	
+43	12.322654000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.23	172.22.0.10	46	
+44	12.324862000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.10	172.22.0.23	4	
+45	12.325255000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.23	172.22.0.10	46	
+46	12.325450000	eth:ethertype:ip:sctp:ngap:ngap	172.22.0.10	172.22.0.23	41	
+47	12.325593000	eth:ethertype:ip:sctp:ngap:ngap	172.22.0.23	172.22.0.10	41	
+48	12.330549000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.10	172.22.0.23	14	
+49	12.330674000	eth:ethertype:ip:sctp:ngap:ngap	172.22.0.23	172.22.0.10	14	
+51	12.538130000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs:ngap:ngap:nas-5gs	172.22.0.23	172.22.0.10	46,46	
+52	12.538427000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.10	172.22.0.23	4	
+53	12.543555000	eth:ethertype:ip:udp:pfcp	172.22.0.7	172.22.0.8		50
+54	12.543754000	eth:ethertype:ip:udp:pfcp	172.22.0.8	172.22.0.7		51
+55	12.544328000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.10	172.22.0.23	29	
+57	12.545187000	eth:ethertype:ip:sctp:ngap:ngap	172.22.0.23	172.22.0.10	29	
+58	12.545631000	eth:ethertype:ip:udp:pfcp	172.22.0.7	172.22.0.8		52
+59	12.545701000	eth:ethertype:ip:udp:pfcp	172.22.0.8	172.22.0.7		53
+63	21.647124000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.23	172.22.0.10	15	
+64	21.648064000	eth:ethertype:ip:udp:pfcp	172.22.0.7	172.22.0.8		54
+65	21.648167000	eth:ethertype:ip:udp:pfcp	172.22.0.8	172.22.0.7		55
+66	21.652679000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.10	172.22.0.23	4	
+67	21.653062000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.23	172.22.0.10	46	
+68	21.656168000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.10	172.22.0.23	4	
+69	21.656499000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.23	172.22.0.10	46	
+70	21.656684000	eth:ethertype:ip:sctp:ngap:ngap	172.22.0.10	172.22.0.23	41	
+71	21.656780000	eth:ethertype:ip:sctp:ngap:ngap	172.22.0.23	172.22.0.10	41	
+72	21.660563000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.10	172.22.0.23	14	
+73	21.660714000	eth:ethertype:ip:sctp:ngap:ngap	172.22.0.23	172.22.0.10	14	
+75	21.866102000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs:ngap:ngap:nas-5gs	172.22.0.23	172.22.0.10	46,46	
+76	21.866303000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.10	172.22.0.23	4	
+77	21.871030000	eth:ethertype:ip:udp:pfcp	172.22.0.7	172.22.0.8		50
+78	21.871236000	eth:ethertype:ip:udp:pfcp	172.22.0.8	172.22.0.7		51
+79	21.871737000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.10	172.22.0.23	29	
+81	21.872517000	eth:ethertype:ip:sctp:ngap:ngap	172.22.0.23	172.22.0.10	29	
+82	21.872961000	eth:ethertype:ip:udp:pfcp	172.22.0.7	172.22.0.8		52
+83	21.873016000	eth:ethertype:ip:udp:pfcp	172.22.0.8	172.22.0.7		53
+84	22.001110000	eth:ethertype:ip:udp:pfcp	172.22.0.7	172.22.0.8		1
+85	22.001191000	eth:ethertype:ip:udp:pfcp	172.22.0.8	172.22.0.7		2
+86	22.001210000	eth:ethertype:ip:udp:pfcp	172.22.0.8	172.22.0.7		1
+87	22.001251000	eth:ethertype:ip:udp:pfcp	172.22.0.7	172.22.0.8		2
+91	30.956219000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.23	172.22.0.10	15	
+92	30.957135000	eth:ethertype:ip:udp:pfcp	172.22.0.7	172.22.0.8		54
+93	30.957239000	eth:ethertype:ip:udp:pfcp	172.22.0.8	172.22.0.7		55
+94	30.961916000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.10	172.22.0.23	4	
+95	30.962295000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.23	172.22.0.10	46	
+96	30.964440000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.10	172.22.0.23	4	
+97	30.964816000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.23	172.22.0.10	46	
+98	30.964991000	eth:ethertype:ip:sctp:ngap:ngap	172.22.0.10	172.22.0.23	41	
+99	30.965119000	eth:ethertype:ip:sctp:ngap:ngap	172.22.0.23	172.22.0.10	41	
+100	30.968908000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.10	172.22.0.23	14	
+101	30.969080000	eth:ethertype:ip:sctp:ngap:ngap	172.22.0.23	172.22.0.10	14	
+103	31.170082000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs:ngap:ngap:nas-5gs	172.22.0.23	172.22.0.10	46,46	
+104	31.170231000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.10	172.22.0.23	4	
+105	31.174519000	eth:ethertype:ip:udp:pfcp	172.22.0.7	172.22.0.8		50
+106	31.174724000	eth:ethertype:ip:udp:pfcp	172.22.0.8	172.22.0.7		51
+107	31.175285000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.10	172.22.0.23	29	
+109	31.176015000	eth:ethertype:ip:sctp:ngap:ngap	172.22.0.23	172.22.0.10	29	
+110	31.176431000	eth:ethertype:ip:udp:pfcp	172.22.0.7	172.22.0.8		52
+111	31.176488000	eth:ethertype:ip:udp:pfcp	172.22.0.8	172.22.0.7		53
+113	33.003427000	eth:ethertype:ip:udp:pfcp	172.22.0.7	172.22.0.8		1
+114	33.003429000	eth:ethertype:ip:udp:pfcp	172.22.0.8	172.22.0.7		1
+115	33.003477000	eth:ethertype:ip:udp:pfcp	172.22.0.7	172.22.0.8		2
+116	33.003478000	eth:ethertype:ip:udp:pfcp	172.22.0.8	172.22.0.7		2
+119	40.271511000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.23	172.22.0.10	15	
+120	40.272466000	eth:ethertype:ip:udp:pfcp	172.22.0.7	172.22.0.8		54
+121	40.272566000	eth:ethertype:ip:udp:pfcp	172.22.0.8	172.22.0.7		55
+122	40.276887000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.10	172.22.0.23	4	
+123	40.277262000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.23	172.22.0.10	46	
+124	40.279333000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.10	172.22.0.23	4	
+125	40.279649000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.23	172.22.0.10	46	
+126	40.279810000	eth:ethertype:ip:sctp:ngap:ngap	172.22.0.10	172.22.0.23	41	
+127	40.279912000	eth:ethertype:ip:sctp:ngap:ngap	172.22.0.23	172.22.0.10	41	
+128	40.283535000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.10	172.22.0.23	14	
+129	40.283630000	eth:ethertype:ip:sctp:ngap:ngap	172.22.0.23	172.22.0.10	14	
+131	40.490086000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs:ngap:ngap:nas-5gs	172.22.0.23	172.22.0.10	46,46	
+132	40.490234000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.10	172.22.0.23	4	
+133	40.494282000	eth:ethertype:ip:udp:pfcp	172.22.0.7	172.22.0.8		50
+134	40.494477000	eth:ethertype:ip:udp:pfcp	172.22.0.8	172.22.0.7		51
+135	40.494964000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.10	172.22.0.23	29	
+137	40.495714000	eth:ethertype:ip:sctp:ngap:ngap	172.22.0.23	172.22.0.10	29	
+138	40.496139000	eth:ethertype:ip:udp:pfcp	172.22.0.7	172.22.0.8		52
+139	40.496187000	eth:ethertype:ip:udp:pfcp	172.22.0.8	172.22.0.7		53
+141	44.007767000	eth:ethertype:ip:udp:pfcp	172.22.0.8	172.22.0.7		1
+142	44.007764000	eth:ethertype:ip:udp:pfcp	172.22.0.7	172.22.0.8		1
+143	44.007829000	eth:ethertype:ip:udp:pfcp	172.22.0.8	172.22.0.7		2
+144	44.007829000	eth:ethertype:ip:udp:pfcp	172.22.0.7	172.22.0.8		2
+147	49.575490000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.23	172.22.0.10	15	
+148	49.576439000	eth:ethertype:ip:udp:pfcp	172.22.0.7	172.22.0.8		54
+149	49.576540000	eth:ethertype:ip:udp:pfcp	172.22.0.8	172.22.0.7		55
+150	49.581293000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.10	172.22.0.23	4	
+151	49.581650000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.23	172.22.0.10	46	
+152	49.583776000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.10	172.22.0.23	4	
+153	49.584141000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.23	172.22.0.10	46	
+154	49.584322000	eth:ethertype:ip:sctp:ngap:ngap	172.22.0.10	172.22.0.23	41	
+155	49.584405000	eth:ethertype:ip:sctp:ngap:ngap	172.22.0.23	172.22.0.10	41	
+156	49.588121000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.10	172.22.0.23	14	
+157	49.588226000	eth:ethertype:ip:sctp:ngap:ngap	172.22.0.23	172.22.0.10	14	
+159	49.794081000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs:ngap:ngap:nas-5gs	172.22.0.23	172.22.0.10	46,46	
+160	49.794242000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.10	172.22.0.23	4	
+161	49.798471000	eth:ethertype:ip:udp:pfcp	172.22.0.7	172.22.0.8		50
+162	49.798658000	eth:ethertype:ip:udp:pfcp	172.22.0.8	172.22.0.7		51
+163	49.799192000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.10	172.22.0.23	29	
+165	49.799923000	eth:ethertype:ip:sctp:ngap:ngap	172.22.0.23	172.22.0.10	29	
+166	49.800314000	eth:ethertype:ip:udp:pfcp	172.22.0.7	172.22.0.8		52
+167	49.800366000	eth:ethertype:ip:udp:pfcp	172.22.0.8	172.22.0.7		53
+169	55.011053000	eth:ethertype:ip:udp:pfcp	172.22.0.8	172.22.0.7		1
+170	55.011165000	eth:ethertype:ip:udp:pfcp	172.22.0.7	172.22.0.8		2
+171	55.011192000	eth:ethertype:ip:udp:pfcp	172.22.0.7	172.22.0.8		1
+172	55.011234000	eth:ethertype:ip:udp:pfcp	172.22.0.8	172.22.0.7		2
+175	58.925271000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.23	172.22.0.10	15	
+176	58.926350000	eth:ethertype:ip:udp:pfcp	172.22.0.7	172.22.0.8		54
+177	58.926457000	eth:ethertype:ip:udp:pfcp	172.22.0.8	172.22.0.7		55
+178	58.931414000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.10	172.22.0.23	4	
+179	58.931775000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.23	172.22.0.10	46	
+180	58.933842000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.10	172.22.0.23	4	
+181	58.934177000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.23	172.22.0.10	46	
+182	58.934344000	eth:ethertype:ip:sctp:ngap:ngap	172.22.0.10	172.22.0.23	41	
+183	58.934477000	eth:ethertype:ip:sctp:ngap:ngap	172.22.0.23	172.22.0.10	41	
+184	58.938065000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.10	172.22.0.23	14	
+185	58.938159000	eth:ethertype:ip:sctp:ngap:ngap	172.22.0.23	172.22.0.10	14	
+187	59.146092000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs:ngap:ngap:nas-5gs	172.22.0.23	172.22.0.10	46,46	
+188	59.146245000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.10	172.22.0.23	4	
+189	59.150358000	eth:ethertype:ip:udp:pfcp	172.22.0.7	172.22.0.8		50
+190	59.150538000	eth:ethertype:ip:udp:pfcp	172.22.0.8	172.22.0.7		51
+191	59.151070000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.10	172.22.0.23	29	
+193	59.151792000	eth:ethertype:ip:sctp:ngap:ngap	172.22.0.23	172.22.0.10	29	
+194	59.152208000	eth:ethertype:ip:udp:pfcp	172.22.0.7	172.22.0.8		52
+195	59.152252000	eth:ethertype:ip:udp:pfcp	172.22.0.8	172.22.0.7		53
+199	66.018221000	eth:ethertype:ip:udp:pfcp	172.22.0.8	172.22.0.7		1
+200	66.018259000	eth:ethertype:ip:udp:pfcp	172.22.0.7	172.22.0.8		1
+201	66.018310000	eth:ethertype:ip:udp:pfcp	172.22.0.8	172.22.0.7		2
+202	66.018325000	eth:ethertype:ip:udp:pfcp	172.22.0.7	172.22.0.8		2
+203	68.229012000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.23	172.22.0.10	15	
+204	68.230398000	eth:ethertype:ip:udp:pfcp	172.22.0.7	172.22.0.8		54
+205	68.230488000	eth:ethertype:ip:udp:pfcp	172.22.0.8	172.22.0.7		55
+206	68.235040000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.10	172.22.0.23	4	
+207	68.235399000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.23	172.22.0.10	46	
+208	68.237367000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.10	172.22.0.23	4	
+209	68.237684000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.23	172.22.0.10	46	
+210	68.237824000	eth:ethertype:ip:sctp:ngap:ngap	172.22.0.10	172.22.0.23	41	
+211	68.238001000	eth:ethertype:ip:sctp:ngap:ngap	172.22.0.23	172.22.0.10	41	
+212	68.241658000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.10	172.22.0.23	14	
+213	68.241756000	eth:ethertype:ip:sctp:ngap:ngap	172.22.0.23	172.22.0.10	14	
+215	68.442080000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs:ngap:ngap:nas-5gs	172.22.0.23	172.22.0.10	46,46	
+216	68.442234000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.10	172.22.0.23	4	
+217	68.446441000	eth:ethertype:ip:udp:pfcp	172.22.0.7	172.22.0.8		50
+218	68.446629000	eth:ethertype:ip:udp:pfcp	172.22.0.8	172.22.0.7		51
+219	68.447130000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.10	172.22.0.23	29	
+221	68.447888000	eth:ethertype:ip:sctp:ngap:ngap	172.22.0.23	172.22.0.10	29	
+222	68.448280000	eth:ethertype:ip:udp:pfcp	172.22.0.7	172.22.0.8		52
+223	68.448338000	eth:ethertype:ip:udp:pfcp	172.22.0.8	172.22.0.7		53
+227	77.020185000	eth:ethertype:ip:udp:pfcp	172.22.0.8	172.22.0.7		1
+228	77.020297000	eth:ethertype:ip:udp:pfcp	172.22.0.7	172.22.0.8		2
+229	77.020323000	eth:ethertype:ip:udp:pfcp	172.22.0.7	172.22.0.8		1
+230	77.020349000	eth:ethertype:ip:udp:pfcp	172.22.0.8	172.22.0.7		2
+231	77.907710000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.23	172.22.0.10	15	
+232	77.908594000	eth:ethertype:ip:udp:pfcp	172.22.0.7	172.22.0.8		54
+233	77.908687000	eth:ethertype:ip:udp:pfcp	172.22.0.8	172.22.0.7		55
+234	77.912854000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.10	172.22.0.23	4	
+235	77.913211000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.23	172.22.0.10	46	
+236	77.914951000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.10	172.22.0.23	4	
+237	77.915285000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.23	172.22.0.10	46	
+238	77.915445000	eth:ethertype:ip:sctp:ngap:ngap	172.22.0.10	172.22.0.23	41	
+239	77.915543000	eth:ethertype:ip:sctp:ngap:ngap	172.22.0.23	172.22.0.10	41	
+240	77.919096000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.10	172.22.0.23	14	
+241	77.919198000	eth:ethertype:ip:sctp:ngap:ngap	172.22.0.23	172.22.0.10	14	
+243	78.122080000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs:ngap:ngap:nas-5gs	172.22.0.23	172.22.0.10	46,46	
+244	78.122237000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.10	172.22.0.23	4	
+245	78.126295000	eth:ethertype:ip:udp:pfcp	172.22.0.7	172.22.0.8		50
+246	78.126466000	eth:ethertype:ip:udp:pfcp	172.22.0.8	172.22.0.7		51
+247	78.126943000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.10	172.22.0.23	29	
+249	78.127714000	eth:ethertype:ip:sctp:ngap:ngap	172.22.0.23	172.22.0.10	29	
+250	78.128117000	eth:ethertype:ip:udp:pfcp	172.22.0.7	172.22.0.8		52
+251	78.128189000	eth:ethertype:ip:udp:pfcp	172.22.0.8	172.22.0.7		53
+255	86.840238000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.23	172.22.0.10	15	
+256	86.841236000	eth:ethertype:ip:udp:pfcp	172.22.0.7	172.22.0.8		54
+257	86.841332000	eth:ethertype:ip:udp:pfcp	172.22.0.8	172.22.0.7		55
+258	86.846993000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.10	172.22.0.23	4	
+259	86.847344000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.23	172.22.0.10	46	
+260	86.849377000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.10	172.22.0.23	4	
+261	86.849695000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.23	172.22.0.10	46	
+262	86.849876000	eth:ethertype:ip:sctp:ngap:ngap	172.22.0.10	172.22.0.23	41	
+263	86.849958000	eth:ethertype:ip:sctp:ngap:ngap	172.22.0.23	172.22.0.10	41	
+264	86.853612000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.10	172.22.0.23	14	
+265	86.853723000	eth:ethertype:ip:sctp:ngap:ngap	172.22.0.23	172.22.0.10	14	
+267	87.058096000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs:ngap:ngap:nas-5gs	172.22.0.23	172.22.0.10	46,46	
+268	87.058248000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.10	172.22.0.23	4	
+269	87.062621000	eth:ethertype:ip:udp:pfcp	172.22.0.7	172.22.0.8		50
+270	87.062826000	eth:ethertype:ip:udp:pfcp	172.22.0.8	172.22.0.7		51
+271	87.063338000	eth:ethertype:ip:sctp:ngap:ngap:nas-5gs	172.22.0.10	172.22.0.23	29	
+273	87.064114000	eth:ethertype:ip:sctp:ngap:ngap	172.22.0.23	172.22.0.10	29	
+274	87.064537000	eth:ethertype:ip:udp:pfcp	172.22.0.7	172.22.0.8		52
+275	87.064587000	eth:ethertype:ip:udp:pfcp	172.22.0.8	172.22.0.7		53
+277	87.976733000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.23,192.168.100.11	172.22.0.8,172.30.0.100		
+278	87.976889000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.8,172.30.0.100	172.22.0.23,192.168.100.11		
+279	88.021010000	eth:ethertype:ip:udp:pfcp	172.22.0.8	172.22.0.7		1
+280	88.021115000	eth:ethertype:ip:udp:pfcp	172.22.0.7	172.22.0.8		2
+281	88.021137000	eth:ethertype:ip:udp:pfcp	172.22.0.7	172.22.0.8		1
+282	88.021163000	eth:ethertype:ip:udp:pfcp	172.22.0.8	172.22.0.7		2
+283	88.978234000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.23,192.168.100.11	172.22.0.8,172.30.0.100		
+284	88.978335000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.8,172.30.0.100	172.22.0.23,192.168.100.11		
+285	90.002263000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.23,192.168.100.11	172.22.0.8,172.30.0.100		
+286	90.002363000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.8,172.30.0.100	172.22.0.23,192.168.100.11		
+287	91.026247000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.23,192.168.100.11	172.22.0.8,172.30.0.100		
+288	91.026340000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.8,172.30.0.100	172.22.0.23,192.168.100.11		
+289	92.050271000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.23,192.168.100.11	172.22.0.8,172.30.0.100		
+290	92.050368000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.8,172.30.0.100	172.22.0.23,192.168.100.11		
+293	93.074233000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.23,192.168.100.11	172.22.0.8,172.30.0.100		
+294	93.074328000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.8,172.30.0.100	172.22.0.23,192.168.100.11		
+295	94.098244000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.23,192.168.100.11	172.22.0.8,172.30.0.100		
+296	94.098358000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.8,172.30.0.100	172.22.0.23,192.168.100.11		
+297	95.122237000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.23,192.168.100.11	172.22.0.8,172.30.0.100		
+298	95.122337000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.8,172.30.0.100	172.22.0.23,192.168.100.11		
+299	96.146226000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.23,192.168.100.11	172.22.0.8,172.30.0.100		
+300	96.146307000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.8,172.30.0.100	172.22.0.23,192.168.100.11		
+301	97.170521000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.23,192.168.100.11	172.22.0.8,172.30.0.100		
+302	97.170690000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.8,172.30.0.100	172.22.0.23,192.168.100.11		
+303	98.171119000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.23,192.168.100.11	172.22.0.8,172.30.0.100		
+304	98.171233000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.8,172.30.0.100	172.22.0.23,192.168.100.11		
+305	99.021362000	eth:ethertype:ip:udp:pfcp	172.22.0.7	172.22.0.8		1
+306	99.021368000	eth:ethertype:ip:udp:pfcp	172.22.0.8	172.22.0.7		1
+307	99.021407000	eth:ethertype:ip:udp:pfcp	172.22.0.8	172.22.0.7		2
+308	99.021407000	eth:ethertype:ip:udp:pfcp	172.22.0.7	172.22.0.8		2
+311	99.218264000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.23,192.168.100.11	172.22.0.8,172.30.0.100		
+312	99.218343000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.8,172.30.0.100	172.22.0.23,192.168.100.11		
+313	100.242230000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.23,192.168.100.11	172.22.0.8,172.30.0.100		
+314	100.242337000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.8,172.30.0.100	172.22.0.23,192.168.100.11		
+315	101.266246000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.23,192.168.100.11	172.22.0.8,172.30.0.100		
+316	101.266358000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.8,172.30.0.100	172.22.0.23,192.168.100.11		
+317	102.290238000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.23,192.168.100.11	172.22.0.8,172.30.0.100		
+318	102.290330000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.8,172.30.0.100	172.22.0.23,192.168.100.11		
+319	103.314232000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.23,192.168.100.11	172.22.0.8,172.30.0.100		
+320	103.314316000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.8,172.30.0.100	172.22.0.23,192.168.100.11		
+321	104.338246000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.23,192.168.100.11	172.22.0.8,172.30.0.100		
+322	104.338332000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.8,172.30.0.100	172.22.0.23,192.168.100.11		
+325	105.362231000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.23,192.168.100.11	172.22.0.8,172.30.0.100		
+326	105.362331000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.8,172.30.0.100	172.22.0.23,192.168.100.11		
+327	106.386251000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.23,192.168.100.11	172.22.0.8,172.30.0.100		
+328	106.386372000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.8,172.30.0.100	172.22.0.23,192.168.100.11		
+329	107.410244000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.23,192.168.100.11	172.22.0.8,172.30.0.100		
+330	107.410356000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.8,172.30.0.100	172.22.0.23,192.168.100.11		
+331	108.434225000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.23,192.168.100.11	172.22.0.8,172.30.0.100		
+332	108.434329000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.8,172.30.0.100	172.22.0.23,192.168.100.11		
+333	109.458244000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.23,192.168.100.11	172.22.0.8,172.30.0.100		
+334	109.458337000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.8,172.30.0.100	172.22.0.23,192.168.100.11		
+335	110.022686000	eth:ethertype:ip:udp:pfcp	172.22.0.8	172.22.0.7		1
+336	110.022686000	eth:ethertype:ip:udp:pfcp	172.22.0.7	172.22.0.8		1
+337	110.022726000	eth:ethertype:ip:udp:pfcp	172.22.0.7	172.22.0.8		2
+338	110.022726000	eth:ethertype:ip:udp:pfcp	172.22.0.8	172.22.0.7		2
+339	110.482240000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.23,192.168.100.11	172.22.0.8,172.30.0.100		
+340	110.482333000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.8,172.30.0.100	172.22.0.23,192.168.100.11		
+343	111.506236000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.23,192.168.100.11	172.22.0.8,172.30.0.100		
+344	111.506344000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.8,172.30.0.100	172.22.0.23,192.168.100.11		
+345	112.530290000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.23,192.168.100.11	172.22.0.8,172.30.0.100		
+346	112.530395000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.8,172.30.0.100	172.22.0.23,192.168.100.11		
+347	113.554260000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.23,192.168.100.11	172.22.0.8,172.30.0.100		
+348	113.554376000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.8,172.30.0.100	172.22.0.23,192.168.100.11		
+349	114.578270000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.23,192.168.100.11	172.22.0.8,172.30.0.100		
+350	114.578379000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.8,172.30.0.100	172.22.0.23,192.168.100.11		
+351	115.602279000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.23,192.168.100.11	172.22.0.8,172.30.0.100		
+352	115.602399000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.8,172.30.0.100	172.22.0.23,192.168.100.11		
+355	116.626242000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.23,192.168.100.11	172.22.0.8,172.30.0.100		
+356	116.626347000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.8,172.30.0.100	172.22.0.23,192.168.100.11		
+359	117.650782000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.23,192.168.100.11	172.22.0.8,172.30.0.100		
+360	117.650905000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.8,172.30.0.100	172.22.0.23,192.168.100.11		
+361	118.675244000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.23,192.168.100.11	172.22.0.8,172.30.0.100		
+362	118.675355000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.8,172.30.0.100	172.22.0.23,192.168.100.11		
+363	119.698250000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.23,192.168.100.11	172.22.0.8,172.30.0.100		
+364	119.698351000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.8,172.30.0.100	172.22.0.23,192.168.100.11		
+365	120.722252000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.23,192.168.100.11	172.22.0.8,172.30.0.100		
+366	120.722355000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.8,172.30.0.100	172.22.0.23,192.168.100.11		
+367	121.023722000	eth:ethertype:ip:udp:pfcp	172.22.0.8	172.22.0.7		1
+368	121.023818000	eth:ethertype:ip:udp:pfcp	172.22.0.7	172.22.0.8		2
+369	121.023838000	eth:ethertype:ip:udp:pfcp	172.22.0.7	172.22.0.8		1
+370	121.023875000	eth:ethertype:ip:udp:pfcp	172.22.0.8	172.22.0.7		2
+371	121.746253000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.23,192.168.100.11	172.22.0.8,172.30.0.100		
+372	121.746333000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.8,172.30.0.100	172.22.0.23,192.168.100.11		
+373	122.770278000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.23,192.168.100.11	172.22.0.8,172.30.0.100		
+374	122.770414000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.8,172.30.0.100	172.22.0.23,192.168.100.11		
+377	123.794234000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.23,192.168.100.11	172.22.0.8,172.30.0.100		
+378	123.794335000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.8,172.30.0.100	172.22.0.23,192.168.100.11		
+379	124.818233000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.23,192.168.100.11	172.22.0.8,172.30.0.100		
+380	124.818349000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.8,172.30.0.100	172.22.0.23,192.168.100.11		
+381	125.842233000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.23,192.168.100.11	172.22.0.8,172.30.0.100		
+382	125.842312000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.8,172.30.0.100	172.22.0.23,192.168.100.11		
+383	126.866242000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.23,192.168.100.11	172.22.0.8,172.30.0.100		
+384	126.866349000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.8,172.30.0.100	172.22.0.23,192.168.100.11		
+385	127.890225000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.23,192.168.100.11	172.22.0.8,172.30.0.100		
+386	127.890317000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.8,172.30.0.100	172.22.0.23,192.168.100.11		
+387	128.914238000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.23,192.168.100.11	172.22.0.8,172.30.0.100		
+388	128.914338000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.8,172.30.0.100	172.22.0.23,192.168.100.11		
+391	129.938231000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.23,192.168.100.11	172.22.0.8,172.30.0.100		
+392	129.938342000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.8,172.30.0.100	172.22.0.23,192.168.100.11		
+393	130.962233000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.23,192.168.100.11	172.22.0.8,172.30.0.100		
+394	130.962348000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.8,172.30.0.100	172.22.0.23,192.168.100.11		
+395	131.986222000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.23,192.168.100.11	172.22.0.8,172.30.0.100		
+396	131.986315000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.8,172.30.0.100	172.22.0.23,192.168.100.11		
+397	132.024429000	eth:ethertype:ip:udp:pfcp	172.22.0.8	172.22.0.7		1
+398	132.024529000	eth:ethertype:ip:udp:pfcp	172.22.0.7	172.22.0.8		2
+399	132.024547000	eth:ethertype:ip:udp:pfcp	172.22.0.7	172.22.0.8		1
+400	132.024583000	eth:ethertype:ip:udp:pfcp	172.22.0.8	172.22.0.7		2
+401	133.010247000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.23,192.168.100.11	172.22.0.8,172.30.0.100		
+402	133.010357000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.8,172.30.0.100	172.22.0.23,192.168.100.11		
+403	134.034334000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.23,192.168.100.11	172.22.0.8,172.30.0.100		
+404	134.034549000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.8,172.30.0.100	172.22.0.23,192.168.100.11		
+405	135.035844000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.23,192.168.100.11	172.22.0.8,172.30.0.100		
+406	135.035934000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.8,172.30.0.100	172.22.0.23,192.168.100.11		
+409	136.082258000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.23,192.168.100.11	172.22.0.8,172.30.0.100		
+410	136.082361000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.8,172.30.0.100	172.22.0.23,192.168.100.11		
+411	137.106296000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.23,192.168.100.11	172.22.0.8,172.30.0.100		
+412	137.106398000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.8,172.30.0.100	172.22.0.23,192.168.100.11		
+413	138.130250000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.23,192.168.100.11	172.22.0.8,172.30.0.100		
+414	138.130342000	eth:ethertype:ip:udp:gtp:ip:icmp:data	172.22.0.8,172.30.0.100	172.22.0.23,192.168.100.11		

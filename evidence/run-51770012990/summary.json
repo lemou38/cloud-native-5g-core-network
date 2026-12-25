@@ -1,0 +1,84 @@
+{
+  "environment": {
+    "date_utc": "2026-12-25T10:25:01Z",
+    "kernel": "7.0.0-1018-aws",
+    "cpus": "4",
+    "os": "Ubuntu 24.04.5 LTS",
+    "docker": "28.0.4",
+    "docker_open5gs commit": "da68435950ae1a761e5d812aace5b6281b855da2",
+    "open5gs image": "ghcr.io/herlesupreeth/docker_open5gs@sha256:7c92cd60d40a3e41a2d6e211f297010851b60310a2237eb91d2501395c797766",
+    "ueransim image": "ghcr.io/herlesupreeth/docker_ueransim@sha256:cb0ccd058a5a4f11ba0d1721c848c7406a815c3fa68ff3416f324776f359f2b6"
+  },
+  "ue_cycles": [
+    {
+      "registered": true,
+      "first_attempt": false,
+      "pdu_session": true,
+      "registration_ms": 10026,
+      "pdu_session_ms": 10245
+    },
+    {
+      "registered": true,
+      "first_attempt": true,
+      "pdu_session": true,
+      "registration_ms": 14,
+      "pdu_session_ms": 228
+    },
+    {
+      "registered": true,
+      "first_attempt": true,
+      "pdu_session": true,
+      "registration_ms": 16,
+      "pdu_session_ms": 234
+    },
+    {
+      "registered": true,
+      "first_attempt": true,
+      "pdu_session": true,
+      "registration_ms": 14,
+      "pdu_session_ms": 234
+    },
+    {
+      "registered": true,
+      "first_attempt": true,
+      "pdu_session": true,
+      "registration_ms": 16,
+      "pdu_session_ms": 230
+    }
+  ],
+  "ping": {
+    "received": 50,
+    "rtt_min_ms": 0.502,
+    "rtt_mean_ms": 0.79652,
+    "rtt_median_ms": 0.6575,
+    "rtt_max_ms": 1.51,
+    "rtt_p95_ms": 1.4,
+    "sent": 50,
+    "packet_loss_percent": 0.0
+  },
+  "iperf3_uplink": {
+    "throughput_mbps": 851.9753724614143,
+    "duration_seconds": 20.045365
+  },
+  "iperf3_downlink": {
+    "throughput_mbps": 1009.2449635595907,
+    "duration_seconds": 20.000187
+  },
+  "upf_restart": {
+    "probes": 400,
+    "lost": 1,
+    "restarts": [
+      {
+        "recovered": true,
+        "outage_s": 0.42
+      }
+    ]
+  },
+  "negative_control_isolated": true,
+  "captured_packets": {
+    "pfcp": 66,
+    "ngap": 71,
+    "nas-5gs": 49,
+    "gtp": 100
+  }
+}

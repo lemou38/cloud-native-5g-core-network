@@ -1,0 +1,55 @@
+PING 172.30.0.100 (172.30.0.100) from 192.168.100.11 uesimtun0: 56(84) bytes of data.
+[1798194842.624964] 64 bytes from 172.30.0.100: icmp_seq=1 ttl=63 time=0.682 ms
+[1798194843.626363] 64 bytes from 172.30.0.100: icmp_seq=2 ttl=63 time=0.373 ms
+[1798194844.650400] 64 bytes from 172.30.0.100: icmp_seq=3 ttl=63 time=0.403 ms
+[1798194845.674442] 64 bytes from 172.30.0.100: icmp_seq=4 ttl=63 time=0.448 ms
+[1798194846.698406] 64 bytes from 172.30.0.100: icmp_seq=5 ttl=63 time=0.374 ms
+[1798194847.722364] 64 bytes from 172.30.0.100: icmp_seq=6 ttl=63 time=0.370 ms
+[1798194848.746386] 64 bytes from 172.30.0.100: icmp_seq=7 ttl=63 time=0.396 ms
+[1798194849.770382] 64 bytes from 172.30.0.100: icmp_seq=8 ttl=63 time=0.389 ms
+[1798194850.794349] 64 bytes from 172.30.0.100: icmp_seq=9 ttl=63 time=0.357 ms
+[1798194851.819086] 64 bytes from 172.30.0.100: icmp_seq=10 ttl=63 time=0.971 ms
+[1798194852.819273] 64 bytes from 172.30.0.100: icmp_seq=11 ttl=63 time=0.435 ms
+[1798194853.866375] 64 bytes from 172.30.0.100: icmp_seq=12 ttl=63 time=0.371 ms
+[1798194854.890379] 64 bytes from 172.30.0.100: icmp_seq=13 ttl=63 time=0.378 ms
+[1798194855.914404] 64 bytes from 172.30.0.100: icmp_seq=14 ttl=63 time=0.406 ms
+[1798194856.938357] 64 bytes from 172.30.0.100: icmp_seq=15 ttl=63 time=0.365 ms
+[1798194857.962367] 64 bytes from 172.30.0.100: icmp_seq=16 ttl=63 time=0.375 ms
+[1798194858.986349] 64 bytes from 172.30.0.100: icmp_seq=17 ttl=63 time=0.341 ms
+[1798194860.010356] 64 bytes from 172.30.0.100: icmp_seq=18 ttl=63 time=0.376 ms
+[1798194861.034428] 64 bytes from 172.30.0.100: icmp_seq=19 ttl=63 time=0.436 ms
+[1798194862.058383] 64 bytes from 172.30.0.100: icmp_seq=20 ttl=63 time=0.386 ms
+[1798194863.082361] 64 bytes from 172.30.0.100: icmp_seq=21 ttl=63 time=0.377 ms
+[1798194864.106383] 64 bytes from 172.30.0.100: icmp_seq=22 ttl=63 time=0.369 ms
+[1798194865.130358] 64 bytes from 172.30.0.100: icmp_seq=23 ttl=63 time=0.371 ms
+[1798194866.154372] 64 bytes from 172.30.0.100: icmp_seq=24 ttl=63 time=0.384 ms
+[1798194867.178438] 64 bytes from 172.30.0.100: icmp_seq=25 ttl=63 time=0.430 ms
+[1798194868.202407] 64 bytes from 172.30.0.100: icmp_seq=26 ttl=63 time=0.415 ms
+[1798194869.226424] 64 bytes from 172.30.0.100: icmp_seq=27 ttl=63 time=0.422 ms
+[1798194870.250450] 64 bytes from 172.30.0.100: icmp_seq=28 ttl=63 time=0.426 ms
+[1798194871.274371] 64 bytes from 172.30.0.100: icmp_seq=29 ttl=63 time=0.364 ms
+[1798194872.298961] 64 bytes from 172.30.0.100: icmp_seq=30 ttl=63 time=0.498 ms
+[1798194873.323401] 64 bytes from 172.30.0.100: icmp_seq=31 ttl=63 time=0.413 ms
+[1798194874.346396] 64 bytes from 172.30.0.100: icmp_seq=32 ttl=63 time=0.400 ms
+[1798194875.370396] 64 bytes from 172.30.0.100: icmp_seq=33 ttl=63 time=0.397 ms
+[1798194876.394371] 64 bytes from 172.30.0.100: icmp_seq=34 ttl=63 time=0.362 ms
+[1798194877.418453] 64 bytes from 172.30.0.100: icmp_seq=35 ttl=63 time=0.469 ms
+[1798194878.442374] 64 bytes from 172.30.0.100: icmp_seq=36 ttl=63 time=0.373 ms
+[1798194879.466373] 64 bytes from 172.30.0.100: icmp_seq=37 ttl=63 time=0.387 ms
+[1798194880.490324] 64 bytes from 172.30.0.100: icmp_seq=38 ttl=63 time=0.320 ms
+[1798194881.514389] 64 bytes from 172.30.0.100: icmp_seq=39 ttl=63 time=0.398 ms
+[1798194882.538349] 64 bytes from 172.30.0.100: icmp_seq=40 ttl=63 time=0.359 ms
+[1798194883.562376] 64 bytes from 172.30.0.100: icmp_seq=41 ttl=63 time=0.378 ms
+[1798194884.586375] 64 bytes from 172.30.0.100: icmp_seq=42 ttl=63 time=0.382 ms
+[1798194885.610389] 64 bytes from 172.30.0.100: icmp_seq=43 ttl=63 time=0.393 ms
+[1798194886.634356] 64 bytes from 172.30.0.100: icmp_seq=44 ttl=63 time=0.374 ms
+[1798194887.658416] 64 bytes from 172.30.0.100: icmp_seq=45 ttl=63 time=0.411 ms
+[1798194888.683825] 64 bytes from 172.30.0.100: icmp_seq=46 ttl=63 time=1.75 ms
+[1798194889.683983] 64 bytes from 172.30.0.100: icmp_seq=47 ttl=63 time=0.418 ms
+[1798194890.730658] 64 bytes from 172.30.0.100: icmp_seq=48 ttl=63 time=0.517 ms
+[1798194891.754423] 64 bytes from 172.30.0.100: icmp_seq=49 ttl=63 time=0.385 ms
+[1798194892.778394] 64 bytes from 172.30.0.100: icmp_seq=50 ttl=63 time=0.370 ms
+
+--- 172.30.0.100 ping statistics ---
+50 packets transmitted, 50 received, 0% packet loss, time 50153ms
+rtt min/avg/max/mdev = 0.320/0.438/1.747/0.210 ms
